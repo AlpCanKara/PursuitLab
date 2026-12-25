@@ -1,0 +1,54 @@
+0	Remove Rear Seats	1	
+1	Remove Interior Panels	1	
+2	Lightweight Windows	2	
+3	Lightweight Seats	2	
+4	Lightweight Doors	3	
+5	Foam Filled Interior	3	
+6	Short Throw Shift Kit	1	
+7	Light Flywheel	1	
+8	Differential	1	9,11
+9	Limited Slip Differential	2	8,11
+10	High Performance Clutch	2	
+11	6 Speed Transmission	3	9,8
+12	Dry Shot Of Nitrous	1	13,14
+13	Wet Shot Of Nitrous	2	12,14
+14	Direct Port Nitrous Oxide	3	12,13
+15	Muffler	1	19
+16	Cold Air Intake System	1	
+17	Replace Headers	1	25
+18	Mild Camshaft And Cam Gears	1	22
+19	Cat Back Exhaust System	2	15
+20	High Flow Intake Manifold	2	
+21	Larger Diameter Downpipe	2	
+22	Racing Camshaft And Gears	3	18
+23	Port And Polish Heads	3	
+24	Blueprint The Block	3	
+25	High Flow Headers	3	17
+26	Stage 1 Turbo Kit	1	27,28
+27	Stage 2 Turbo Kit	2	26,28
+28	Stage 3 Turbo Kit	3	27,26
+29	Sport Springs And Shocks	1	31,35
+30	Strut Tower Bar	1	
+31	Performance Springs And Shocks	2	29,35
+32	Front And Rear Sway Bars	2	37
+35	Coil Over Suspension System	3	29,31
+36	Camber Kit	2	
+37	Large Diameter Sway Bars	3	32
+38	Street Compound Brake Pads	1	42
+39	Steel Braided Brake Lines	1	
+40	Cross Drilled Rotors	1	41,43
+41	Large Diameter Rotors	2	40,43
+42	Race Compound Brake Pads	2	38
+43	Cross Drilled And Slotted Rotors	3	40,41
+44	6 Piston Racing Calipers	3	
+45	Remove Speed Limiter	1	
+46	Performance Chip	2	51
+47	High Flow Fuel Pump	2	
+48	Fuel Pressure Regulator	1	
+49	Fuel Rail	1	
+50	Fuel Filter	1	
+51	Engine Management Unit	3	46
+52	Fuel Injectors	3	
+53	Street Performance Tires	1	54,55
+54	Pro Performance Tires	2	53,55
+55	Extreme Performance Tires	3	53,54

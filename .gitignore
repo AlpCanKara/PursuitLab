@@ -1,0 +1,10 @@
+build/
+*.exe
+*.bak
+shot*.png
+
+reference/
+
+/tests/
+
+.pursuit-yayin

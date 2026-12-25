@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<script>try { if (JSON.parse(localStorage.getItem("pursuit-lab-preferences") || "{}").language !== "tr") { document.documentElement.classList.add("i18n-loading"); setTimeout(function(){ document.documentElement.classList.remove("i18n-loading"); }, 1000); } } catch (_) {}</script>
+<style>.i18n-loading body { visibility: hidden; }</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pursuit Lab</title>
+<meta name="description" content="Need for Speed: Underground 2 ve Most Wanted kayıt düzenleyicisi. Tarayıcıda çalışır, dosyalar bilgisayarından çıkmaz.">
+<link rel="icon" href="../assets/pursuit-lab-mark.png">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  /* The desktop library (Launcher.cs home): header, the OYUN KÜTÜPHANESİ banner, two game cards. */
+  .library { margin: 0 auto; padding: 96px 36px 40px; }
+  body>.top .head1 { height: 88px; padding-top: 28px; }
+  .banner { position: relative; overflow: hidden; border-radius: 10px; border: 1px solid var(--line-soft); border-left: 3px solid var(--accent);
+    background: linear-gradient(90deg, #1b1f28 0%, var(--raised) 70%); padding: 34px 30px 30px; min-height: 178px; display: flex; align-items: flex-end; gap: 16px; flex-wrap: wrap; }
+  .banner::after { content: ""; position: absolute; top: -30%; bottom: -30%; right: 6%; width: 150px; pointer-events: none;
+    background: repeating-linear-gradient(110deg, transparent 0 16px, color-mix(in srgb, var(--accent) 12%, transparent) 16px 30px); transform: skewX(-24deg); }
+  .banner h1 { font: italic 58px/1 Impact, "Arial Narrow Bold", sans-serif; letter-spacing: .01em; margin: 0 0 22px; }
+  .banner p { margin: 0; color: var(--muted); font-size: 15px; }
+  .banner .text { flex: 1; min-width: 260px; position: relative; z-index: 1; }
+  .banner .btn { position: relative; z-index: 1; }
+  #library-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 16px; }
+  .gamecard { position: relative; overflow: hidden; border-radius: 10px; border: 1px solid var(--line-soft); background: var(--raised); min-height: 248px; padding: 24px 26px; display: flex; flex-direction: column; }
+  .gamecard .cover { position: absolute; inset: 0 0 0 30%; background-size: cover; background-position: center 64%; opacity: .4;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 55%); mask-image: linear-gradient(90deg, transparent 0%, #000 55%); }
+  .gamecard > *:not(.cover) { position: relative; }
+  .gamecard .carbon-cover { opacity: 1; background: repeating-linear-gradient(115deg, transparent 0 22px, color-mix(in srgb, var(--accent) 24%, transparent) 22px 36px); }
+  .gamecard .city { color: var(--accent-lit); font-weight: 700; font-size: 14px; letter-spacing: .02em; }
+  .gamecard h2 { font: italic 44px/1.05 Impact, "Arial Narrow Bold", sans-serif; letter-spacing: .01em; margin: 10px 0 8px; text-transform: uppercase; }
+  .gamecard p { color: var(--muted); margin: 0; }
+  .gamecard .session { margin-top: 10px; color: var(--good); font-weight: 700; font-size: 13.5px; white-space: pre; overflow: hidden; text-overflow: ellipsis; }
+  .gamecard .session.pending { color: var(--warn); }
+  .gamecard .actions { margin-top: auto; padding-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .gamecard .actions .btn { min-width: 206px; text-decoration: none; }
+  .library-drop-hint { position: fixed; inset: 16px; z-index: 1000; display: grid; place-items: center; border: 2px dashed var(--accent); border-radius: 12px; background: rgba(15, 18, 24, .94); color: var(--accent-lit); font-size: 24px; font-weight: 700; pointer-events: none; }
+  .notice { margin-top: 26px; color: var(--faint); font-size: 12px; }
+  .credits-link { margin-top: 10px; padding: 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 12px; text-decoration: underline; cursor: pointer; }
+  .credits-link:hover { color: var(--text); }
+  @media (max-width: 720px) { body>.top .head1 { height: 64px; padding-top: 0; } .library { padding: 28px 16px; } .banner { padding: 24px 20px; } .banner .text { min-width: 0; flex-basis: 100%; } .banner h1 { font-size: 36px; } .gamecard h2 { font-size: 34px; } .gamecard .actions .btn { min-width: 0; width: 100%; } }
+</style>
+</head>
+<body>
+<header class="top"><div class="head1" id="head"></div></header>
+<main class="library">
+  <section class="banner">
+    <div class="text">
+      <h1>OYUN KÜTÜPHANESİ</h1>
+      <p>Bir oyun seç veya kayıt dosyasını düzenleyicinin üzerine bırak.</p>
+    </div>
+    <div id="library-actions"></div>
+  </section>
+  <div class="games">
+    <section class="gamecard">
+      <div class="cover" style="background-image:url('../assets/library-underground2-cover.jpg'), repeating-linear-gradient(115deg, transparent 0 22px, color-mix(in srgb, var(--accent) 60%, transparent) 22px 36px)"></div>
+      <div class="city">BAYVIEW&nbsp; / &nbsp;2004</div>
+      <h2>Underground 2</h2>
+      <p>Garaj, araç tasarımı, Dyno ve kariyer.</p>
+      <div class="actions"><a class="btn primary" href="ug2.html"><span>Underground 2’yi aç</span></a></div>
+    </section>
+    <section class="gamecard">
+      <div class="cover" style="background-image:url('../assets/library-mostwanted-cover.jpg'), repeating-linear-gradient(115deg, transparent 0 22px, color-mix(in srgb, var(--accent) 60%, transparent) 22px 36px)"></div>
+      <div class="city">ROCKPORT&nbsp; / &nbsp;2005</div>
+      <h2>Most Wanted</h2>
+      <p>Blacklist, polis takibi, garaj ve performans.</p>
+      <div class="actions"><a class="btn primary" href="mw.html"><span>Most Wanted’ı aç</span></a></div>
+    </section>
+    <section class="gamecard gamecard-carbon">
+      <div class="cover carbon-cover"></div>
+      <div class="city">PALMONT&nbsp; / &nbsp;2006</div>
+      <h2>Carbon</h2>
+      <p>Carbon kayıt düzenleyicisi geliştiriliyor.</p>
+      <div class="actions"><button type="button" class="btn" disabled><span>Yakında</span></button></div>
+    </section>
+  </div>
+  <p class="notice">Kayıtların bilgisayarından çıkmaz; okuma ve yazma bu tarayıcıda yapılır. Pursuit Lab, Electronic Arts ile bağlantılı değildir. Need for Speed, Electronic Arts Inc.'in ticari markasıdır.</p>
+  <button type="button" class="credits-link" id="credits">Kaynaklar</button>
+</main>
+<script>
+  try {
+    const game = sessionStorage.getItem('pursuit-transition-game');
+    const title = document.querySelector(`.gamecard a[href="${game}.html"]`)?.closest('.gamecard')?.querySelector('h2');
+    if (title) title.style.viewTransitionName = 'game-title';
+  } catch {}
+</script>
+<script type="module">
+  import { h, wordmark, gear, openSettings, openCredits, restoreAccent, button, pickFiles, readFile, message, friendlyError, showIntro, recentButton, ask, askLanguageOnce } from "./js/ui.js";
+  import { summary } from "./js/session.js";
+  import { initI18n } from "./js/i18n.js";
+  await Promise.race([initI18n(), new Promise(resolve => setTimeout(resolve, 1000))]);
+  document.documentElement.classList.remove("i18n-loading");
+  import { files } from "./js/store.js";
+  // Opening another save replaces that game's session: ask first if it has unsaved changes.
+  async function go(page, key) {
+    const open = summary(page.startsWith("mw") ? "mw" : "ug2");
+    if (open && open.pending && !await ask("Kaydedilmemiş değişiklikler silinsin mi?")) { await files.remove(key).catch(() => {}); return; }
+    location.href = page + "?open=" + key;
+  }
+  // Open sessions on the cards, as in the desktop launcher (WorkspaceShell.SetLibraryStatus).
+  for (const [game, page] of [["ug2", "ug2.html"], ["mw", "mw.html"]]) {
+    const open = summary(game), link = document.querySelector(`.gamecard .actions a[href="${page}"]`);
+    if (!open || !link) continue;
+    link.querySelector("span").textContent = "Oturuma dön";
+    link.setAttribute("aria-label", "Oturuma dön");
+    link.closest(".gamecard").querySelector("p").after(h("div", { class: "session" + (open.pending ? " pending" : "") },
+      (open.profile || "İsimsiz profil") + (open.pending ? "  ·  Değişiklikler bekliyor" : "  ·  Kayıt açık")));
+  }
+  import { SIZE, recognizesHeader, inspectIntegrity } from "./js/mw-save.js";
+  import { SavePackage } from "./js/ug2-package.js";
+  import { SaveError } from "./js/ug2-save.js";
+  // Carbon is announced but not open yet. Its PC saves are told apart by "20CM" and their fixed size.
+  const CARBON_SOON = "Bu bir Need for Speed Carbon kaydı. Carbon desteği henüz hazır değil, sonraki bir sürümde eklenecek. Dosyada hiçbir değişiklik yapılmadı.";
+  function isCarbonSave(bytes) {
+    if (bytes.length !== 0x4602C) return false;
+    const view = new DataView(bytes.buffer, bytes.byteOffset);
+    return view.getUint32(0, true) === 0x4D433032 && view.getUint32(4, true) === 0x4602C;
+  }
+  async function openSave(selected) {
+    if (!selected.length) return;
+    try {
+      const bytes = await readFile(selected[0]);
+      if (selected.length === 1 && isCarbonSave(bytes)) { message(CARBON_SOON); return; }
+      const mw = selected.length === 1 && bytes.length === SIZE && recognizesHeader(new DataView(bytes.buffer).getUint32(0, true));
+      if (selected.length === 1 && /\.plu2data$/i.test(selected[0].name)) { const key = "library-" + crypto.randomUUID(); await files.put(key, selected); location.href = "ug2.html?open=" + key; return; }
+      if (mw) inspectIntegrity(bytes);
+      else if (selected.length === 2 && selected.some(f => f.name.toUpperCase() === "GARAGE.DAT")) {
+        const garage = selected.find(f => f.name.toUpperCase() === "GARAGE.DAT"), career = selected.find(f => f !== garage);
+        SavePackage.fromPair(career.name, await readFile(career), new Date(career.lastModified), await readFile(garage), new Date(garage.lastModified));
+      } else if (selected.length === 1) await SavePackage.fromBytes(selected[0].name, bytes);
+      else throw new SaveError("Bir kayıt veya kariyer kaydı ile GARAGE.DAT çiftini seç.");
+      const key = "library-" + crypto.randomUUID();
+      await files.put(key, selected);
+      await go(mw ? "mw.html" : "ug2.html", key);
+    } catch (error) { message(friendlyError(error)); }
+  }
+  document.getElementById("library-actions").append(button("Kayıt dosyası aç…", async () => {
+    if (!window.showOpenFilePicker) return openSave(await pickFiles({ multiple: true }));
+    try {
+      const handles = await window.showOpenFilePicker({ multiple: true });
+      const selected = await Promise.all(handles.map(handle => handle.getFile()));
+      const bytes = await readFile(selected[0]);
+      if (selected.length === 1 && isCarbonSave(bytes)) { message(CARBON_SOON); return; }
+      const mw = selected.length === 1 && bytes.length === SIZE && recognizesHeader(new DataView(bytes.buffer).getUint32(0, true));
+      if (selected.length === 1 && /\.plu2data$/i.test(selected[0].name)) { const key = "library-" + crypto.randomUUID(); await files.put(key, selected); location.href = "ug2.html?open=" + key; return; }
+      if (mw) inspectIntegrity(bytes);
+      else if (selected.length === 2 && selected.some(f => f.name.toUpperCase() === "GARAGE.DAT")) {
+        const garage = selected.find(f => f.name.toUpperCase() === "GARAGE.DAT"), career = selected.find(f => f !== garage);
+        SavePackage.fromPair(career.name, await readFile(career), new Date(career.lastModified), await readFile(garage), new Date(garage.lastModified));
+      } else if (selected.length === 1) await SavePackage.fromBytes(selected[0].name, bytes);
+      else throw new SaveError("Bir kayıt veya kariyer kaydı ile GARAGE.DAT çiftini seç.");
+      const key = "library-" + crypto.randomUUID(); await files.put(key, handles);
+      await go(mw ? "mw.html" : "ug2.html", key);
+    } catch (error) { if (error.name !== "AbortError") message(friendlyError(error)); }
+  }, { icon: "open" }));
+  document.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "o") { e.preventDefault(); document.querySelector("#library-actions button").click(); } });
+  document.querySelector('.gamecard .actions').append(h("a", { class: "btn", href: "ug2.html?local=1" }, "Yerel kayıtlar"));
+  document.getElementById("credits").addEventListener("click", openCredits);
+  document.getElementById("library-actions").append(button("Geçmişi temizle", async () => { await files.remove("recent"); message("Son açılanlar listesi temizlendi."); }));
+  const recent = recentButton(async item => {
+    const key = "library-" + crypto.randomUUID();
+    await files.put(key, item.handles);
+    await go(item.game === "mw" ? "mw.html" : "ug2.html", key);
+  });
+  if (recent) document.getElementById("library-actions").append(recent);
+  let dragDepth = 0, dropHint = null;
+  document.addEventListener("dragenter", e => {
+    if (!e.dataTransfer.types.includes("Files")) return;
+    dragDepth++;
+    if (!dropHint) { dropHint = h("div", { class: "library-drop-hint" }, "Kaydı veya oyun verisi paketini bırak"); document.body.append(dropHint); }
+  });
+  document.addEventListener("dragleave", () => { if (--dragDepth <= 0 && dropHint) { dropHint.remove(); dropHint = null; dragDepth = 0; } });
+  document.addEventListener("dragover", e => e.preventDefault());
+  document.addEventListener("drop", e => { e.preventDefault(); dragDepth = 0; if (dropHint) { dropHint.remove(); dropHint = null; } openSave(Array.from(e.dataTransfer.files)); });
+  restoreAccent(); showIntro(); askLanguageOnce();
+  document.getElementById("head").append(
+    h("a", { class: "brand", href: "index.html" }, wordmark(), h("span", { class: "rule" }), h("span", { class: "game" }, "Oyun kütüphanesi")),
+    h("div", { style: { flex: 1 } }),
+    h("button", { type: "button", class: "btn", onclick: openSettings }, gear(), h("span", {}, "Ayarlar")));
+</script>
+</body>
+</html>

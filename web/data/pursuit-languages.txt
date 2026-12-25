@@ -1,0 +1,551 @@
+Dil|Language|Idioma
+Dil / Language|Language / Idioma|Idioma / Language
+Dili uygula|Apply language|Aplicar idioma
+Kayıt kaynağını değiştir|Change save source|Cambiar origen de partidas
+Kaydedilmemiş değişiklikler var. Bunları silip devam etmek istiyor musun?|You have unsaved changes. Discard them and continue?|Hay cambios sin guardar. ¿Descartarlos y continuar?
+Bekleyen değişiklikler|Pending changes|Cambios pendientes
+Pursuit Lab · Kayıt kaynağı|Pursuit Lab · Save source|Pursuit Lab · Origen de partidas
+Hangi kaydı düzenleyeceksin?|Which save do you want to edit?|¿Qué partida quieres editar?
+Need for Speed: Most Wanted (2005)  ·  Kayıt kaynağını seç|Need for Speed: Most Wanted (2005)  ·  Choose a save source|Need for Speed: Most Wanted (2005)  ·  Elige el origen
+Tarayıcı / NFSMWO|Browser / NFSMWO|Navegador / NFSMWO
+Chrome ve Edge’deki NFSMWO profillerini\nbul. Tek oyunculu kayıtlarını düzenle.|Find profiles in Chrome and Edge.\nEdit your single-player saves.|Busca perfiles en Chrome y Edge.\nEdita tus partidas de un jugador.
+Tarayıcı kayıtlarını aç|Open browser saves|Abrir partidas del navegador
+Windows / Yerel kayıt|Windows / Local saves|Windows / Partidas locales
+Bilgisayara kurulu oyunun kayıtlarını\nBelgeler klasöründen bul ve düzenle.|Find and edit saves from the installed\ngame in your Documents folder.|Busca y edita partidas del juego instalado\nen la carpeta Documentos.
+Windows kayıtlarını aç|Open Windows saves|Abrir partidas de Windows
+Kayıt değişiklikleri yedek alındıktan sonra uygulanır.|Changes are applied after a backup is created.|Se crea una copia antes de aplicar cambios.
+Tarayıcı|Browser|Navegador
+Yerel kayıt|Local save|Partida local
+   ·   Yerel kayıt|   ·   Local save|   ·   Partida local
+Tek oyunculu|Single-player|Un jugador
+Çevrimiçi|Online|En línea
+Yerel|Local|Local
+Dosya|File|Archivo
+Kayıt klasörü seç…|Choose save folder…|Elegir carpeta de partidas…
+Tarayıcı profil klasörü seç…|Choose browser profile folder…|Elegir carpeta del perfil web…
+Oyunu açıp profili yeniden yükle.|Open the game and reload your profile.|Abre el juego y vuelve a cargar tu perfil.
+NFSMWO sekmesini yenile.|Refresh the NFSMWO tab.|Actualiza la pestaña de NFSMWO.
+Vazgeç|Cancel|Cancelar
+Çıkış|Exit|Salir
+Kapat|Close|Cerrar
+Anladım|Got it|Entendido
+Ayarlar|Settings|Ajustes
+Ayarlar · Pursuit Lab|Settings · Pursuit Lab|Ajustes · Pursuit Lab
+Ayarlar  ·  görünüm, animasyon, yedekler, profil takibi, teşhis|Settings · language, appearance, backups and diagnostics|Ajustes · idioma, apariencia, copias y diagnóstico
+Değişiklikler hemen uygulanır ve bir sonraki açılış için saklanır.|Preferences are saved for your next launch.|Las preferencias se guardan para el próximo inicio.
+Görünüm|Appearance|Apariencia
+Vurgu rengi|Accent color|Color de acento
+Polis mavisi|Police blue|Azul policial
+Siren kırmızısı|Siren red|Rojo sirena
+Most Wanted turuncusu|Most Wanted orange|Naranja Most Wanted
+Nitro yeşili|Nitro green|Verde nitro
+Neon mor|Neon purple|Morado neón
+Hafif animasyonlar|Light animations|Animaciones suaves
+Sayfa geçişleri, sayaçlar ve kart hareketleri.|Page transitions, counters and card animations.|Transiciones, contadores y movimiento de tarjetas.
+Açılış animasyonu|Startup animation|Animación de inicio
+Uygulama açılırken logo gösterisi. Hafif animasyonlar kapalıyken hiç gösterilmez.|Show the logo animation on launch when animations are enabled.|Muestra el logo al iniciar si las animaciones están activadas.
+Üstte kayıt sağlığı göstergesini göster|Show the save health badge|Mostrar el estado de la partida
+Tek bakışta kayıt durumu; tıklayınca MD5, CRC1, VERİ ve CRC2 ayrıntıları açılır.|See save health at a glance. Click to inspect MD5 and CRC checks.|Consulta el estado. Haz clic para ver MD5 y CRC.
+Kayıt güvenliği|Save safety|Protección de partidas
+Saklanacak yedek sayısı|Backups to keep|Copias que se conservan
+Her kayıttan önce bir yedek alınır; bundan eskiler silinir. Hasarlı kopyalar hiç silinmez.|A backup is created before every save. Damaged copies are always kept.|Se crea una copia antes de guardar. Las copias dañadas se conservan.
+Kaydetmeden önce onay sor|Confirm before saving|Confirmar antes de guardar
+\"Yedekle ve kaydet\" yapılacak değişikliklerin listesini gösterip onay ister.|“Back up and save” shows a list of changes and asks for confirmation.|«Copiar y guardar» muestra los cambios y pide confirmación.
+Oyun kaydı değişince otomatik yenile|Refresh when the game saves|Actualizar cuando guarde el juego
+Oyun yeni kayıt yazınca profil kendiliğinden yeniden okunur. Bekleyen değişiklik varsa dokunulmaz.|Reload game saves automatically while preserving pending edits.|Recarga las partidas sin perder los cambios pendientes.
+Teşhis|Diagnostics|Diagnóstico
+Ham kayıt bilgileri; sorun ararken işe yarar, günlük kullanımda gizlenebilir.|Raw save data for troubleshooting.|Datos de la partida para diagnosticar problemas.
+Garaj kartlarında Teşhis düğmesini göster|Show Diagnostics on garage cards|Mostrar Diagnóstico en el garaje
+Araç atölyesinde parça bloğu satırını göster|Show part block details in the workshop|Mostrar detalles de piezas en el taller
+Klasörler|Folders|Carpetas
+Klasörü aç|Open folder|Abrir carpeta
+Bu kaydın yedekleri|Backups for this save|Copias de esta partida
+Kayıt dosyası|Save file|Archivo de partida
+Ayar dosyası|Settings file|Archivo de ajustes
+Hakkında|About|Acerca de
+Pursuit Lab  ·  sürüm |Pursuit Lab  ·  version |Pursuit Lab  ·  versión 
+Need for Speed: Most Wanted (web) kayıt düzenleyicisi. Kayıt yapısıyla ilgili bilgilerin bir kısmı |Save editor for Need for Speed: Most Wanted (2005). Format research is based in part on the |Editor de partidas de Need for Speed: Most Wanted (2005). El formato se basa en parte en la documentación de 
+sprintstate/nfs-mw-save-editor (GPL-3.0) projesinin belgelerinden alınmıştır. Oyun ikonları ve görselleri oyunun kendisine aittir.|sprintstate/nfs-mw-save-editor (GPL-3.0) documentation. Game icons and artwork belong to their owners.|sprintstate/nfs-mw-save-editor (GPL-3.0). Los iconos e imágenes pertenecen a sus propietarios.
+Varsayılanlara dön|Restore defaults|Restaurar valores
+Bütün ayarlar ilk hâline dönsün mü?|Restore all settings to their defaults?|¿Restaurar los valores predeterminados?
+Genel bakış|Overview|Resumen
+Garaj & Polis|Garage & Heat|Garaje y policía
+Araç atölyesi|Car workshop|Taller de coches
+Yedekler|Backups|Copias
+Kayıt aç|Open save|Abrir partida
+Yenile|Refresh|Actualizar
+Profilleri yenile|Refresh profiles|Actualizar perfiles
+Kayıtları yenile|Refresh saves|Actualizar partidas
+Kayıt sağlam|Save healthy|Partida válida
+Kayıtta sorun|Save has issues|Partida con errores
+Kontrol yok|Not checked|Sin verificar
+Kayıt sağlığı. Ayrıntı için tıkla.|Save health. Click for details.|Estado de la partida. Haz clic para ver detalles.
+VERİ|DATA|DATOS
+Kariyerin. Kontrol sende.|Your career. Your call.|Tu carrera. Tú decides.
+Bir bölüm seç, değişiklikleri hazırla ve kaydetmeden önce gözden geçir.|Choose a section, prepare edits and review them before saving.|Elige una sección, prepara los cambios y revísalos antes de guardar.
+KARİYER DOSYASI|CAREER FILE|ARCHIVO DE CARRERA
+HEAT  ·  AKTİF ARAÇ|HEAT  ·  ACTIVE CAR|NIVEL  ·  COCHE ACTIVO
+KARİYER ATÖLYESİ|CAREER WORKSHOP|TALLER DE CARRERA
+BAKİYE|BALANCE|SALDO
+TOPLAM ARANMA|TOTAL BOUNTY|RECOMPENSA TOTAL
+KAÇIŞ|ESCAPES|HUIDAS
+YAKALANMA|BUSTS|ARRESTOS
+KARİYER ARAÇLARI|CAREER CARS|COCHES DE CARRERA
+ARABALARIM|MY CARS|MIS COCHES
+Profil ve bakiye|Profile and balance|Perfil y saldo
+Oyunda görünen parayı ve profil adını düzenle.|Edit your in-game cash and profile name.|Edita el dinero y el nombre del perfil en el juego.
+PROFİL ADI|PROFILE NAME|NOMBRE DEL PERFIL
+Oyunda görünen profil adı|In-game profile name|Nombre del perfil en el juego
+Şimdi: |Now: |Ahora: 
+Aktif araç|Active car|Coche activo
+Henüz hazırlanmış değişiklik yok.|No changes prepared yet.|Aún no hay cambios preparados.
+Bir kayıt seç; kariyerin burada özetlenir.|Select a save to see your career summary here.|Elige una partida para ver el resumen de tu carrera.
+Bu kayıt okunamadı.|This save could not be read.|No se pudo leer esta partida.
+Kariyer bilgisi okunamadı.|Career data could not be read.|No se pudieron leer los datos de carrera.
+Kayıt seçilmedi|No save selected|Ninguna partida seleccionada
+Kayıt seçilmedi.|No save selected.|Ninguna partida seleccionada.
+Önce bir kayıt seç.|Select a save first.|Primero elige una partida.
+Bu kayıt okunamadı; yalnızca dışa aktarılabilir.|This save could not be read. You can export it.|No se pudo leer esta partida. Puedes exportarla.
+Bu kayıt çevrimiçi; yalnızca görüntülenir ve dışa aktarılabilir.|You can view and export this online save.|Puedes ver y exportar esta partida en línea.
+Tek oyunculu kayda geç|Switch to single-player|Cambiar a un jugador
+BLACKLIST TAMAMLANDI  ·  #1 Razor yenildi|BLACKLIST COMPLETE  ·  #1 Razor defeated|BLACKLIST COMPLETA  ·  #1 Razor derrotado
+  ·  SIRADAKİ RAKİP|  ·  NEXT RIVAL|  ·  PRÓXIMO RIVAL
+YARIŞ ZAFERİ|RACE WINS|VICTORIAS
+POLİS HEDEFİ|MILESTONES|HITOS POLICIALES
+BOUNTY  ·  HEDEF |BOUNTY  ·  TARGET |RECOMPENSA  ·  META 
+500 BİN|500K|500 MIL
+1 MİLYON|1 MILLION|1 MILLÓN
+50 MİLYON|50 MILLION|50 MILLONES
+999 MİLYON|999 MILLION|999 MILLONES
+Yedekle ve kaydet|Back up and save|Copiar y guardar
+Değişiklikleri gör|Review changes|Revisar cambios
+Son yedeğe dön|Restore backup|Restaurar copia
+Kayıtların güvende olsun.|Keep your saves safe.|Protege tus partidas.
+Yedek oluştur, eski bir kayda dön veya dosyanın sağlığını kontrol et.|Create backups, restore an earlier save or check file integrity.|Crea copias, restaura una partida anterior o verifica el archivo.
+Şimdi yedek al|Back up now|Crear copia ahora
+Kopyayı dışa aktar…|Export a copy…|Exportar una copia…
+Diskte göster|Show in Explorer|Mostrar en el Explorador
+Yedek geçmişi…|Backup history…|Historial de copias…
+Harici yedekten kurtar…|Recover from external backup…|Recuperar desde una copia externa…
+Aynı profile içe aktar…|Import into same profile…|Importar al mismo perfil…
+Kayıt dosyası aç…|Open save file…|Abrir archivo de partida…
+Kayıt sağlığı / Checksums|Save integrity / Checksums|Integridad / Checksums
+Yedekle|Back up|Crear copia
+Geri yükle|Restore|Restaurar
+Dosya ve denetim|Files and integrity|Archivos e integridad
+Geri yüklemeden önce mevcut kayıt otomatik yedeklenir.|The current save is backed up before restoring.|Se crea una copia antes de restaurar.
+Son yedekler|Recent backups|Copias recientes
+Geri yüklemek için çift tıkla.|Double-click to restore.|Haz doble clic para restaurar.
+ Checksum onarımı yeni bir kopya oluşturur; bozulmuş kariyer verisinin kurtarılması anlamına gelmez.| Checksum repair creates a separate copy and leaves career data as-is.| La reparación de checksums crea una copia y conserva los datos de carrera.
+Henüz yedek yok.|No backups yet.|Aún no hay copias.
+   ·   hasarlı kopya|   ·   damaged copy|   ·   copia dañada
+YARIŞLAR|RACES|CARRERAS
+POLİS GÖREVLERİ|POLICE MILESTONES|HITOS POLICIALES
+ÖDÜL İŞARETLERİ|REWARD MARKERS|MARCADORES DE PREMIO
+6 karttan 2'sini seçersin  ·  bonus kartlar önce|Pick 2 of 6 cards  ·  bonus cards first|Elige 2 de 6 cartas  ·  primero las extra
+Aşamayı hazırla|Prepare stage|Preparar etapa
+Aşamayı hazırla · Pursuit Lab|Prepare stage · Pursuit Lab|Preparar etapa · Pursuit Lab
+Seçim, kariyer ilerlemesini bu aşamaya taşımak üzere hazırlanır. Kayda uygulamadan önce değişiklikleri inceleyebilirsin.|Stage this chapter for your career. Review the changes before saving.|Prepara esta etapa de la carrera. Revisa los cambios antes de guardar.
+Hazırla|Prepare|Preparar
+Şablon dosyası seç…|Choose template file…|Elegir archivo de plantilla…
+Bu aşamanın şablonu bulunamadı.|The template for this stage was not found.|No se encontró la plantilla para esta etapa.
+SEÇİLİ RAKİP|SELECTED RIVAL|RIVAL SELECCIONADO
+Kayıttaki rakip  ·  #|Rival in save  ·  #|Rival en la partida  ·  #
+Galibiyet|Wins|Victorias
+Polis görevi|Milestones|Hitos policiales
+Aranma puanı|Bounty|Recompensa
+Tamamlandı|Completed|Completado
+Tamamlanmadı|Incomplete|Pendiente
+ tamamlandı| completed| completado
+ · Tamamlandı| · Completed| · Completado
+ · Kayıttaki rakip| · Rival in save| · Rival en la partida
+ · Ayrıntıları aç| · Open details| · Abrir detalles
+RAKİP|RIVAL|RIVAL
+Bu kayıt için veri okunamadı.|Could not read data for this save.|No se pudieron leer los datos de esta partida.
+Bu aşamada etkinlik kaydı yok.|No events are recorded for this stage.|Esta etapa no tiene eventos registrados.
+Bu bölümde gösterilecek etkinlik yok.|There are no events to show here.|No hay eventos para mostrar.
+  ·  YARIŞLAR|  ·  RACES|  ·  CARRERAS
+  ·  POLİS HEDEFLERİ|  ·  POLICE MILESTONES|  ·  HITOS POLICIALES
+  ·  ÖDÜL KARTLARI|  ·  REWARD CARDS|  ·  CARTAS DE PREMIO
+Rakip serisi|Boss series|Serie del rival
+Rakip serisi · |Boss series · |Serie del rival · 
+  ·  Rakip serisi|  ·  Boss series|  ·  Serie del rival
+Tur yarışı|Circuit|Circuito
+Elemeli tur|Lap knockout|Eliminación
+Kontrol noktası|Tollbooth|Contrarreloj
+Hız kamerası|Speedtrap|Radar
+Yarış|Race|Carrera
+Etkinlik |Event |Evento 
+Takip süresi|Pursuit duration|Duración de persecución
+Takip puanı|Pursuit bounty|Recompensa de persecución
+Kaçış süresi|Time to evade|Tiempo de huida
+Polis hasarı|Police damage|Daños policiales
+İhlaller|Infractions|Infracciones
+Çivili şerit|Spike strips|Bandas de clavos
+Kamu zararı|Cost to state|Daños públicos
+Hız noktası|Speed camera|Cámara de velocidad
+Hedef  |Target  |Objetivo  
+Pembe kâğıt|Pink slip|Título del coche
+Ekstra para|Extra cash|Dinero extra
+GÖRSEL|VISUAL|VISUAL
+PARÇA|PART|PIEZA
+Ödül teklifini görmek için bir kayıt seç.|Select a save to see the rewards.|Elige una partida para ver los premios.
+Razor karşılaşmasında ödül işareti teklifi yok.|Razor's showdown has no reward markers.|El duelo contra Razor no ofrece marcadores.
+Ekstra para ödülü. Tutar oyun tarafından belirlenir.|Bonus cash. The game determines the amount.|Dinero extra. El juego determina el importe.
+Rakibin arabasının pembe kâğıdı: |Title to the rival's car: |Título del coche del rival: 
+. Bir sonraki güvenli eve gidişinde araba garajında olur.|. The car appears in your garage on your next safehouse visit.|. El coche aparecerá en el garaje la próxima vez que visites el refugio.
+Kariyer aşaması hazır. Uygulama sırasında mevcut kaydın yedeği alınacak.|Stage prepared. The current save will be backed up before applying it.|Etapa preparada. Se creará una copia antes de aplicarla.
+Kariyer yarışları açık|Career races open|Carreras de carrera abiertas
+Rakip yarışına hazır|Ready for rival race|Listo para el duelo
+Yarışları aç|Open races|Abrir carreras
+   ·   Uygulama bekliyor|   ·   Pending save|   ·   Pendiente de guardar
+Garaj|Garage|Garaje
+Araçları modele veya kayıt bölümüne göre bul.|Find cars by model or garage type.|Busca coches por modelo o por garaje.
+Tüm araçlar|All cars|Todos los coches
+Arabalarım|My Cars|Mis coches
+Kariyer|Career|Carrera
+Aktif|Active|Activo
+Kariyer garajı|Career garage|Garaje de carrera
+Kariyer aracı|Career car|Coche de carrera
+KARİYER YUVASI |CAREER SLOT |PLAZA DE CARRERA 
+   ·   AKTİF|   ·   ACTIVE|   ·   ACTIVO
+ · Yuva | · Slot | · Plaza 
+Yuva |Slot |Plaza 
+ (aktif)| (active)| (activo)
+Model ara…|Search models…|Buscar modelo…
+Performans|Performance|Rendimiento
+Performans kaydı bağlı.|Performance data linked.|Datos de rendimiento vinculados.
+Parça kaydı doğrulanamadı.|Parts data could not be verified.|No se pudieron verificar las piezas.
+Bu filtreyle gösterilecek araç bulunamadı.|No cars match this filter.|No hay coches para este filtro.
+Teşhis ▾|Diagnostics ▾|Diagnóstico ▾
+Teşhis ▴|Diagnostics ▴|Diagnóstico ▴
+HACİZ|IMPOUND|INCAUTACIÓN
+Çizgileri sil|Clear strikes|Borrar marcas
+Hacizdeki aracın çizgileri silinemez.|Strikes cannot be cleared on an impounded car.|No se pueden borrar marcas de un coche incautado.
+Bu araçta haciz çizgisi yok.|This car has no impound strikes.|Este coche no tiene marcas de incautación.
+Kaydederken bu aracın haciz çizgilerini sıfırlar.|Clear this car's impound strikes when saving.|Borra las marcas de este coche al guardar.
+Tüm Heat'leri x1 yap|Set all Heat to x1|Poner todo el nivel en x1
+Tüm haciz çizgilerini sil|Clear all strikes|Borrar todas las marcas
+Heat ve haciz ayarları|Heat and impound settings|Ajustes de nivel e incautación
+Bütün kariyer araçlarının Heat'i x1 olarak hazırlandı.|Heat x1 prepared for all career cars.|Nivel x1 preparado para todos los coches de carrera.
+Haciz çizgisi olan araç yok.|No cars have impound strikes.|Ningún coche tiene marcas de incautación.
+kayıtta |in save |en partida 
+  ·  sınır x|  ·  cap x|  ·  límite x
+Silinecek  ✓|Will clear  ✓|Se borrará  ✓
+Kaçış|Escapes|Huidas
+Yakalanma|Busts|Arrestos
+Seçili aracın kaçış sayısı|Escapes for the selected car|Huidas del coche elegido
+Seçili aracın yakalanma sayısı|Busts for the selected car|Arrestos del coche elegido
+Aracını seç. Tarzını oluştur.|Pick your car. Build your style.|Elige tu coche. Dale tu estilo.
+Takılı parçaları düzenle veya koleksiyonuna yeni bir araç ekle.|Edit installed parts or add a car to your collection.|Edita las piezas instaladas o añade un coche a tu colección.
+01 / Mevcut aracım|01 / Current car|01 / Coche actual
+02 / Araç galerisi|02 / Car gallery|02 / Galería de coches
+KAYDEDİLMEDİ|UNSAVED|SIN GUARDAR
+Dışa aktar…|Export…|Exportar…
+Parçaları düzenle…|Edit parts…|Editar piezas…
+paket yok|stock|de serie
+En üst performans|Max performance|Rendimiento máximo
+Stok|Stock|De serie
+Junkman tak|Install Junkman|Instalar Junkman
+Junkman kaldır|Remove Junkman|Quitar Junkman
+Tümü|All|Todo
+Gövde|Body|Carrocería
+Görünüm|Appearance|Apariencia
+Görsel|Visual|Visual
+Polis|Police|Policía
+Araç ara…  (model veya rakip adı)|Search by car or rival…|Buscar coche o rival…
+JSON dosyası ekle…|Add JSON file…|Añadir archivo JSON…
+Seçilenleri hazırla|Prepare selected|Preparar selección
+Araç seçilmedi|No cars selected|Ningún coche seleccionado
+Araç seç|Select cars|Seleccionar coches
+HAZIRLANAN ARAÇ YOK|NO CARS PREPARED|SIN COCHES PREPARADOS
+HAZIRLANAN ARAÇLAR|PREPARED CARS|COCHES PREPARADOS
+HAZIRLANANLAR  ·  |PREPARED  ·  |PREPARADOS  ·  
+Bonus ve özel araçlar|Bonus and special cars|Coches extra y especiales
+Bonus ve özel araç kütüphanesi|Bonus and special car library|Biblioteca de coches especiales
+Kutuları işaretle, hedefi seç ve araçları birlikte hazırla.|Select cars and a destination to prepare them together.|Selecciona coches y un destino para prepararlos juntos.
+ARAÇ KÜTÜPHANESİ|CAR LIBRARY|BIBLIOTECA DE COCHES
+Seçilebilir araçlar|Available cars|Coches disponibles
+Kaydetmeyi bekleyen araçlar|Cars waiting to be saved|Coches pendientes de guardar
+Ana ekrana dön|Return to editor|Volver al editor
+Sıradan çıkar|Remove from queue|Quitar de la cola
+Hazırlananlardan çıkar|Remove from prepared|Quitar de preparados
+Araç eklemek için düzenlenebilir bir kayıt seç.|Select an editable save before adding cars.|Elige una partida editable antes de añadir coches.
+Bu filtreyle araç bulunamadı.|No cars match this filter.|No hay coches para este filtro.
+İndiriliyor…|Downloading…|Descargando…
+  boş yuva|  free slots|  plazas libres
+ boş yuva| free slots| plazas libres
+ araç seçildi| cars selected| coches seleccionados
+   ·   Kariyerde |   ·   Career: |   ·   Carrera: 
+Fren|Brakes|Frenos
+Motor|Engine|Motor
+Süspansiyon|Suspension|Suspensión
+Lastik|Tires|Neumáticos
+Şanzıman|Transmission|Transmisión
+Gövde kiti|Body kit|Kit de carrocería
+Kaput|Hood|Capó
+Spoiler|Spoiler|Alerón
+Jant|Wheels|Llantas
+Tavan hava girişi|Roof scoop|Toma de techo
+Gösterge|Gauges|Indicadores
+Vinil|Vinyl|Vinilo
+Çıkartma|Decal|Calcomanía
+Boya|Paint|Pintura
+Hapisten çıkma|Get out of jail|Salir de la cárcel
+Ek haciz hakkı|Extra impound strike|Marca extra
+Aracı hacizden çıkarma|Get car out of impound|Recuperar coche incautado
+Özel fren yükseltme hakkı|Unique brake upgrade marker|Marcador de mejora de frenos
+Özel motor yükseltme hakkı|Unique engine upgrade marker|Marcador de mejora de motor
+Özel nitro yükseltme hakkı|Unique nitrous upgrade marker|Marcador de mejora de nitro
+Uyumlu araç için güç yükseltmesi|Power upgrade for compatible cars|Mejora de potencia para coches compatibles
+Özel süspansiyon yükseltmesi|Unique suspension upgrade|Mejora especial de suspensión
+Özel lastik yükseltme hakkı|Unique tire upgrade marker|Marcador de mejora de neumáticos
+Özel şanzıman yükseltmesi|Unique transmission upgrade|Mejora especial de transmisión
+Özel gövde kiti hakkı|Unique body kit marker|Marcador de kit de carrocería
+Özel kaput hakkı|Unique hood marker|Marcador de capó
+Özel spoiler hakkı|Unique spoiler marker|Marcador de alerón
+Özel jant hakkı|Unique wheel marker|Marcador de llantas
+Tavan hava girişi hakkı|Roof scoop marker|Marcador de toma de techo
+Özel gösterge hakkı|Unique gauge marker|Marcador de indicadores
+Özel vinil hakkı|Unique vinyl marker|Marcador de vinilo
+Çıkartma ödül hakkı|Decal marker|Marcador de calcomanía
+Boya ödül hakkı|Paint marker|Marcador de pintura
+Yakalanınca ücretsiz çıkış|Get out of jail free|Salir de la cárcel gratis
+Araç için bir ek haciz çizgisi|One extra impound strike|Una marca extra de incautación
+Hacizli aracı geri alma hakkı|Release an impounded car|Recuperar un coche incautado
+Junkman atölyesi|Junkman workshop|Taller Junkman
+Ödül hakkı ekle. Oyundaki dükkânda aracına tak.|Add markers and use them at the in-game shop.|Añade marcadores y úsalos en la tienda del juego.
+Ödül ara…|Search rewards…|Buscar premios…
+Ödül adı ara|Search by reward name|Buscar por nombre del premio
+Eklediklerim|My additions|Mis adiciones
+İLK KEZ Mİ KULLANIYORSUN?|FIRST TIME HERE?|¿PRIMERA VEZ?
+HIZLI BAŞLANGIÇ|QUICK START|INICIO RÁPIDO
+ENVANTER|INVENTORY|INVENTARIO
+ENVANTER · Kayıt seç|INVENTORY · Select a save|INVENTARIO · Elige una partida
+BOŞ YUVA   |FREE SLOTS   |PLAZAS LIBRES   
+Henüz ekleme hazırlamadın.|No additions prepared yet.|Aún no has preparado adiciones.
+ŞİMDİ   |CURRENT   |ACTUAL   
+KAYDEDİNCE   |AFTER SAVING   |AL GUARDAR   
+ hak| markers| marcadores
+ hak  (+| markers  (+| marcadores  (+
+ hak kaydedilmeyi bekliyor.| markers ready to save.| marcadores listos para guardar.
+ HAK HAZIR| MARKERS READY| MARCADORES LISTOS
+7 performans türüne +1|+1 to all 7 types|+1 a los 7 tipos
+Fren, motor, NOS, turbo, süspansiyon, lastik ve şanzımana birer hak ekler. 7 boş yuva gerekir.|Adds one marker per performance type. Requires 7 free slots.|Añade un marcador por tipo de rendimiento. Requiere 7 plazas libres.
+7 parça türüne birer hak.\n7 boş envanter yuvası gerekir.|One marker per part type.\nRequires 7 free inventory slots.|Un marcador por tipo de pieza.\nRequiere 7 plazas libres.
+Bu eklemeleri sıfırla|Reset these additions|Restablecer adiciones
+Nasıl kullanılır?|How to use|Cómo se usa
+ · Nasıl kullanılır?| · How to use| · Cómo se usa
+Junkman eklemeleri sıfırlandı. Mevcut ödül hakların korundu.|Pending Junkman additions cleared. Existing markers are kept.|Se borraron las adiciones pendientes. Tus marcadores se conservan.
+Bu ekranda henüz kaydetmediğin eklemeleri geri alır. Kayıttaki mevcut haklar aynı kalır.|Clear pending additions while keeping the markers in your save.|Borra las adiciones pendientes y conserva los marcadores guardados.
+Bu kartta hazırladığın eklemeyi bir azaltır.|Remove one pending marker from this card.|Quita un marcador pendiente de esta tarjeta.
+Bu ödül ne işe yarar ve oyunda nerede kullanılır?|What does this reward do and where can I use it?|¿Para qué sirve este premio y dónde se usa?
+Envanter dolu. Hazırladığın eklemelerden birini − ile azaltabilirsin.|Inventory full. Use − to remove a pending addition.|Inventario lleno. Usa − para quitar una adición pendiente.
+Junkman eklemesi yok. Kartlardaki + düğmesiyle başlayabilirsin.|No Junkman additions. Use + on a card to get started.|Sin adiciones Junkman. Usa + en una tarjeta para empezar.
+Bu paket için 7 boş yuva gerekiyor. İstediğin parçaları tek tek ekleyebilirsin.|This pack needs 7 free slots. You can also add individual markers.|Este paquete requiere 7 plazas libres. También puedes añadir marcadores por separado.
+7 performans türüne birer hak hazırlandı. Kaydet düğmesiyle uygulanacak.|One marker per performance type prepared. Save to apply.|Se preparó un marcador por tipo de rendimiento. Guarda para aplicar.
+Önce üstten bir kayıt seç.\n\nBurada her parçanın mevcut hak sayısını göreceksin. Kaydın bulunamazsa Kayıt & Yedek bölümünden dosyanı açabilirsin.|Select a save above.\n\nThis screen shows the marker count for each part. You can also open a file from Backups.|Elige una partida arriba.\n\nAquí verás los marcadores por pieza. También puedes abrir un archivo desde Copias.
+Henüz bu filtrede ekleme yok.\nEklediklerim işaretini kaldırıp bir parçada + düğmesine bas.|No additions match this filter.\nClear My additions and press + on a part.|No hay adiciones en este filtro.\nDesmarca Mis adiciones y pulsa + en una pieza.
+Bu adla bir ödül bulunamadı.\nAramayı temizlemeyi veya Tümü kategorisini seçmeyi dene.|No rewards match that name.\nClear the search or select All.|No hay premios con ese nombre.\nBorra la búsqueda o selecciona Todo.
+Kaydetmeden önce · Değişiklik özeti|Before saving · Review changes|Antes de guardar · Revisar cambios
+HAZIRLADIĞIN DEĞİŞİKLİKLER|PREPARED CHANGES|CAMBIOS PREPARADOS
+Seçili profil  |Selected profile  |Perfil seleccionado  
+Henüz bir değişiklik hazırlamadın.|No changes prepared yet.|Aún no has preparado cambios.
+Düzenlemeye dön|Back to editing|Volver a editar
+Para   |Cash   |Dinero   
+Araç ekle  ·  |Add car  ·  |Añadir coche  ·  
+Performans ayarı   |Performance edit   |Ajuste de rendimiento   
+Junkman envanter doluluğu|Junkman inventory usage|Uso del inventario Junkman
+Windows kayıtları aranıyor…|Looking for Windows saves…|Buscando partidas de Windows…
+Tarayıcı kayıtları aranıyor…|Looking for browser saves…|Buscando partidas del navegador…
+Windows kaydı bulunamadı. Kayıt aç ile dosyayı seçebilirsin.|No Windows saves found. Use Open save to choose a file.|No se encontraron partidas de Windows. Usa Abrir partida para elegir un archivo.
+Bazı kayıt dosyaları okunamadı. Kayıt aç ile dosyayı seçebilirsin.|Some saves could not be read. Use Open save to choose a file.|No se pudieron leer algunas partidas. Usa Abrir partida para elegir un archivo.
+Bazı tarayıcı dizinleri okunamadı. Kayıt dosyasını elle açabilirsin.|Some browser folders could not be read. You can open a save manually.|No se pudieron leer algunas carpetas del navegador. Puedes abrir una partida manualmente.
+Windows kaydı hazır. Kaydetmeden önce oyunu kapat.|Windows save ready. Close the game before saving.|Partida de Windows lista. Cierra el juego antes de guardar.
+Çevrimiçi kayıt seçildi. Dışa aktarabilirsin.|Online save selected. You can export it.|Partida en línea seleccionada. Puedes exportarla.
+Profil hazır. Uygulamadan önce oyunda ana menüye dön.|Profile ready. Return to the game's main menu before saving.|Perfil listo. Vuelve al menú principal del juego antes de guardar.
+Kayıt bulunamadı. Kayıt dosyaları sekmesinden bir dosya açabilirsin.|No save found. You can open a file from Backups.|No se encontró una partida. Puedes abrir un archivo desde Copias.
+Most Wanted kayıtlarının bulunduğu klasörü seç.|Choose the folder that contains your Most Wanted saves.|Elige la carpeta con tus partidas de Most Wanted.
+Tarayıcı profilinin klasörünü seç.|Choose your browser profile folder.|Elige la carpeta de tu perfil del navegador.
+Windows kayıt dosyasını aç|Open Windows save file|Abrir archivo de partida de Windows
+Kayıt dosyasını aç|Open save file|Abrir archivo de partida
+Bu dosya Windows Most Wanted 2005 v1.3 kaydı olarak tanınmadı.|This file is not recognized as a Most Wanted 2005 v1.3 Windows save.|El archivo no se reconoce como partida de Most Wanted 2005 v1.3 para Windows.
+●  PROFİL TAKİBİ AÇIK|●  PROFILE WATCH ON|●  SEGUIMIENTO ACTIVO
+●  PROFİL TAKİBİ KAPALI|●  PROFILE WATCH OFF|●  SEGUIMIENTO INACTIVO
+●  DOSYA DEĞİŞTİ|●  FILE CHANGED|●  ARCHIVO MODIFICADO
+Oyun yeni kayıt yazdı. Bekleyen ayarları korudum. Uygulamak için önce Yenile'ye bas.|The game wrote a new save. Pending edits are preserved. Refresh before applying them.|El juego escribió una partida. Se conservan los cambios pendientes. Actualiza antes de aplicarlos.
+Oyun kaydı güncellendi. Profil bilgileri yenilendi.|Game save updated. Profile reloaded.|Partida actualizada. Se recargó el perfil.
+İlk yedek yazılamadı. |The first backup could not be written. |No se pudo crear la primera copia. 
+●  Kaydetmeye hazır  ·  |●  Ready to save  ·  |●  Listo para guardar  ·  
+ değişiklik| changes| cambios
+ değişiklik daha| more changes| cambios más
+✓  Diske yazıldı|✓  Saved to disk|✓  Guardado en disco
+✓  Kayıt doğrulandı|✓  Save verified|✓  Partida verificada
+●  Kayıt okunamadı|●  Could not read save|●  No se pudo leer la partida
+●  Kayıt seçilmedi|●  No save selected|●  Ninguna partida seleccionada
+Önce düzenlenebilir bir kayıt seç.|Select an editable save first.|Primero elige una partida editable.
+Kopyayı asıl kayıttan farklı bir konuma kaydet.|Save the copy to a different location.|Guarda la copia en otra ubicación.
+Kopyayı tarayıcı depolaması dışında bir konuma kaydet.|Save the copy outside browser storage.|Guarda la copia fuera del almacenamiento del navegador.
+Kayıt kopyası kaydedildi.|Save copy exported.|Se exportó una copia de la partida.
+Aynı profile ait bir kayıt seç|Select a save from the same profile|Elige una partida del mismo perfil
+Dosya biçimi veya oyun içi profil adı seçili kayıtla eşleşmiyor.|The file format or profile name does not match the selected save.|El formato o el nombre del perfil no coincide con la partida seleccionada.
+ için bu kayıt yüklensin mi?| — import this save?| — ¿importar esta partida?
+Kayıt içe aktar|Import save|Importar partida
+Önce yedek alınacak, sonra şunlar kayda yazılacak:|A backup will be created before these changes are written:|Se creará una copia antes de guardar estos cambios:
+Kaydetmeden önce|Before saving|Antes de guardar
+Uygulanacak değişiklik yok.|There are no changes to apply.|No hay cambios para aplicar.
+Kayıt değişti. Yenile'ye basıp ayarları tekrar seç.|The save changed. Refresh and prepare your edits again.|La partida cambió. Actualiza y vuelve a preparar los cambios.
+Kaydedildi ve yedeklendi. |Saved and backed up. |Partida guardada y copia creada. 
+Yedek almak için sağlam bir tek oyunculu kayıt seç.|Choose a valid single-player save to back up.|Elige una partida válida de un jugador para crear una copia.
+Seçili profilin sağlam kopyası yedeklendi.|A valid copy of the selected save was backed up.|Se creó una copia válida de la partida.
+Yedek geçmişi için tek oyunculu bir kayıt seç.|Select a single-player save to see backup history.|Elige una partida de un jugador para ver el historial.
+Bu profilin henüz yedeği yok.|This profile has no backups yet.|Este perfil aún no tiene copias.
+Yedek geçmişi  ·  |Backup history  ·  |Historial de copias  ·  
+Geri yüklemek istediğin yedeği seç.|Choose the backup to restore.|Elige la copia que quieres restaurar.
+Seçili yedeği yükle|Restore selected backup|Restaurar copia seleccionada
+ son yedeğe döndürülsün mü?| — restore the latest backup?| — ¿restaurar la última copia?
+Yedeği geri yükle|Restore backup|Restaurar copia
+Önce kurtarılacak tek oyunculu kaydı seç.|Select the single-player save to recover first.|Primero elige la partida de un jugador que quieres recuperar.
+Bu profile ait sağlam yedeği seç|Choose a valid backup for this profile|Elige una copia válida de este perfil
+Yedeğin aynı profile ait olduğu doğrulanamadı.|Could not confirm that the backup belongs to this profile.|No se pudo confirmar que la copia pertenezca a este perfil.
+ seçilen yedekten geri yüklensin mi?| — restore from the selected backup?| — ¿restaurar desde la copia seleccionada?
+Harici yedekten kurtar|Recover from external backup|Recuperar desde una copia externa
+Yedek geri yüklendi. |Backup restored. |Copia restaurada.
+Seçilen profil|Selected profile|Perfil elegido
+Kilitli|Locked|Bloqueado
+PERFORMANS|PERFORMANCE|RENDIMIENTO
+Barikat|Roadblocks|Barricadas
+Kayıt, desteklenen NFS MW 2005 PC v1.3 biçimiyle eşleşmiyor.|This is not a supported NFS MW 2005 PC v1.3 save.|Esta partida no coincide con el formato NFS MW 2005 PC v1.3.
+Kayıt başlığı tanınmadı.|Unrecognized save header.|No se reconoce el encabezado de la partida.
+Kayıt bütünlük kontrolünü geçemedi.|The save failed its integrity check.|La partida no pasó la comprobación de integridad.
+Dosya boyutu veya başlığı desteklenmiyor. Otomatik checksum onarımı yapılamaz.|Unsupported file size or header. Automatic checksum repair is unavailable.|Tamaño o encabezado incompatible. No se puede reparar automáticamente el checksum.
+Garaj kaydı doğrulanamadı.|Garage data could not be verified.|No se pudieron verificar los datos del garaje.
+Düzenlenecek kariyer aracı bulunamadı.|No editable career car was found.|No se encontró un coche de carrera editable.
+Profil adı boş olamaz.|The profile name cannot be empty.|El nombre del perfil no puede estar vacío.
+Oyun yalnızca İngilizce harf, rakam ve işaretleri saklar (ş, ğ, ı, ö, ü, ç olmaz).|The game accepts ASCII letters, digits and punctuation only.|El juego solo admite letras ASCII, números y signos.
+Önce kontrol edilecek kaydı seç.|Select a save to inspect first.|Primero elige una partida para verificar.
+Pursuit Lab · Kayıt sağlığı|Pursuit Lab · Save integrity|Pursuit Lab · Integridad de partida
+KAYIT SAĞLIĞI|SAVE INTEGRITY|INTEGRIDAD DE PARTIDA
+Dosya  |File  |Archivo  
+ bayt| bytes| bytes
+Veri CRC|Data CRC|CRC de datos
+DOĞRU|VALID|VÁLIDO
+UYUŞMUYOR|MISMATCH|NO COINCIDE
+Bu kontroller dosyanın saklanan doğrulama değerleriyle içeriğini karşılaştırır. Kaydetme işlemi bu değerleri zaten yeniden hesaplar.|These checks compare stored verification values with the file contents. Saving recalculates them.|Estas comprobaciones comparan los valores guardados con el contenido. Se recalculan al guardar.
+Onarım yeni bir kopya üretir. Checksum düzeltmek, bozulmuş kariyer verisini kurtarmaz. Asıl kayıt aynı kalır.|Repair makes a separate copy. It updates checksums and preserves the existing career data.|La reparación crea una copia, actualiza los checksums y conserva los datos de carrera.
+Checksum düzeltilmiş kopya kaydet…|Save checksum-repaired copy…|Guardar copia con checksum reparado…
+Onarılmış kopyayı kaydet|Save repaired copy|Guardar copia reparada
+Onarılmış kopya için tarayıcı depolaması dışında farklı bir dosya seç.|Choose a different file outside browser storage.|Elige otro archivo fuera del almacenamiento del navegador.
+Checksum düzeltilmiş kopya kaydedildi. Asıl kayıt korundu.|Repaired copy saved. The original was preserved.|Copia reparada guardada. El original se conservó.
+Pursuit Lab · Özel araç garajı|Pursuit Lab · Special cars|Pursuit Lab · Coches especiales
+ROCKPORT  /  GARAJ ENVANTERİ|ROCKPORT  /  GARAGE INVENTORY|ROCKPORT  /  INVENTARIO DEL GARAJE
+Araç ara|Search cars|Buscar coches
+Model adına göre ara|Search by model|Buscar por modelo
+ SEÇİLİ| SELECTED| SELECCIONADOS
+ARAÇ KÜTÜPHANESİ  /  |CAR LIBRARY  /  |BIBLIOTECA DE COCHES  /  
+HAZIRLANAN ARAÇLAR  /  |PREPARED CARS  /  |COCHES PREPARADOS  /  
+ aracı hazırla| cars to prepare| coches para preparar
+Kayıt bu sırada değişti. Seçimi yeniden hazırla.|The save changed. Prepare your selection again.|La partida cambió. Vuelve a preparar la selección.
+Kayıt değişti. Kütüphaneyi yeniden aç.|The save changed. Reopen the library.|La partida cambió. Vuelve a abrir la biblioteca.
+Blacklist arabası indirilemedi. İnternet bağlantını kontrol et ya da JSON dosyasını elle ekle.|Could not download the Blacklist car. Check your connection or add a JSON file manually.|No se pudo descargar el coche. Comprueba la conexión o añade un archivo JSON.
+Eklenecek araç JSON dosyalarını seç|Select car JSON files to add|Elige los archivos JSON de coches
+Araç hazırlamak için düzenlenebilir bir kayıt aç.|Open an editable save to prepare cars.|Abre una partida editable para preparar coches.
+Araç hazırlananlar listesinden çıkarıldı.|Car removed from the prepared list.|Se quitó el coche de la lista de preparados.
+Hazırlanan araçlar, ana ekrandaki Yedekle ve kaydet düğmesiyle garaja yazılır.|Use Back up and save in the editor to add prepared cars to your garage.|Usa Copiar y guardar para añadir los coches preparados al garaje.
+İkonlar & kaynak|Icons and sources|Iconos y fuentes
+Uygulama hakkında|About Pursuit Lab|Acerca de Pursuit Lab
+AKTİF KAYIT|ACTIVE SAVE|PARTIDA ACTIVA
+Pursuit Lab · Durum|Pursuit Lab · Status|Pursuit Lab · Estado
+Mesajın tamamını okumak için tıkla.|Click to read the full message.|Haz clic para leer el mensaje completo.
++1 bir kullanım hakkı ekler.\nKaydetmeden önce sayıları kontrol et.|+1 adds one use.\nCheck the counts before saving.|+1 añade un uso.\nRevisa las cantidades antes de guardar.
+1. İstediğin kartta + düğmesine bas.\n\n2. Oyunda ana menüye dön.\n\n3. Yedekle ve kaydet'e bas.\n\n4. Oyun sekmesini yenile.\n\n5. Parça haklarını dükkânın arka odasında (Backroom) kullan.\n\nHer karttaki ? düğmesi o ödülün özel kullanımını açıklar. Takılı parçaları doğrudan düzenlemek için Performans bölümüne geç.|1. Press + on the card you want.\n\n2. Leave the race or close the Windows game.\n\n3. Select Back up and save.\n\n4. Reload your profile in the game.\n\n5. Use markers in the shop's Backroom.\n\nThe ? on each card explains that reward. Use the workshop to edit installed parts.|1. Pulsa + en la tarjeta que quieras.\n\n2. Sal de la carrera o cierra el juego de Windows.\n\n3. Elige Copiar y guardar.\n\n4. Vuelve a cargar tu perfil en el juego.\n\n5. Usa los marcadores en la trastienda.\n\nEl botón ? explica cada premio. Usa el taller para editar piezas instaladas.
+Pursuit Lab · Junkman rehberi|Pursuit Lab · Junkman guide|Pursuit Lab · Guía Junkman
+Rakibi incele. Başlamak istediğin aşamayı seç.|Inspect the rival and choose a stage to start.|Consulta al rival y elige una etapa.
+Rakip yarışına hazırlan|Prepare for the rival race|Preparar el duelo
+Rakibin kariyer yarışlarını aç|Open the rival's career races|Abrir las carreras del rival
+Doğrudan rakip yarışına hazırlan|Prepare the rival showdown|Preparar el duelo directo
+Rakibin yarışlarını aç|Open the rival's races|Abrir las carreras del rival
+Seçili aşamayı hazırla|Prepare selected stage|Preparar etapa seleccionada
+Dosyadan aç…|Open from file…|Abrir desde archivo…
+Kariyer yarışları|Career races|Carreras de carrera
+Rakip karşılaşması|Rival showdown|Duelo contra el rival
+KAYDINDAKİ RAKİP|RIVAL IN SAVE|RIVAL EN LA PARTIDA
+İNCELENİYOR|INSPECTING|EN REVISIÓN
+Dosyayı aç|Open file|Abrir archivo
+Ayrıntı için tıkla.|Click for details.|Haz clic para ver detalles.
+Haciz |Impound |Incautación 
+   ·   Haciz |   ·   Impound |   ·   Incautación 
+  ·  araç hacizde|  ·  car impounded|  ·  coche incautado
+Haciz çizgileri silinir|Impound strikes will be cleared|Se borrarán las marcas de incautación
+   Haciz çizgilerini sıfırla|   Clear impound strikes|   Borrar marcas de incautación
+   Aranma puanı |   Bounty |   Recompensa 
+   Kaçış |   Escapes |   Huidas 
+   ·   Yakalanma |   ·   Busts |   ·   Arrestos 
+Profil adı   |Profile name   |Nombre del perfil   
+Yalnızca oyun içinde görünen adı değiştirir; tarayıcıdaki dosyanın adı aynı kalır.|Changes the name shown in the game and keeps the save filename.|Cambia el nombre del juego y conserva el nombre del archivo.
+Bütün parçaları modelin en üst paketine çıkarır.|Upgrade all parts to the highest level supported by this model.|Sube todas las piezas al máximo nivel compatible.
+Bütün parçaları standart pakete indirir.|Restore all parts to stock.|Devuelve todas las piezas al estado de serie.
+Takılabilen her parçaya Junkman yükseltmesini takar.|Install Junkman upgrades on eligible parts.|Instala mejoras Junkman en las piezas compatibles.
+Junkman yükseltmelerini söker.|Remove Junkman upgrades.|Quita las mejoras Junkman.
+Seçili aracın yapısını JSON dosyası olarak kaydet.|Save the selected car build as JSON.|Guarda la configuración del coche seleccionado como JSON.
+Kaydet düğmesi önce yedek oluşturur, sonra bu ayarları dosyaya yazar. İşlem bitince oyun sekmesini yenile.|Saving creates a backup before writing the edits. Then reload your profile in the game.|Al guardar se crea una copia antes de escribir los cambios. Luego vuelve a cargar tu perfil en el juego.
+Bu aracın parça bağlantısı veya model sınırı doğrulanamadı.|Could not verify this car's parts or model limits.|No se pudieron verificar las piezas o los límites del coche.
+Düzenlenebilir araç bulunamadı.|No editable car was found.|No se encontró un coche editable.
+   ·   Parçaları veya hazır performans ayarlarını seçebilirsin.|   ·   Edit parts or choose a performance preset.|   ·   Edita las piezas o elige un ajuste de rendimiento.
+   ·   Performans değişikliği uygulama bekliyor.|   ·   Performance edit pending.|   ·   Cambio de rendimiento pendiente.
+ · Performans atölyesi| · Performance workshop| · Taller de rendimiento
+PAKET SEVİYESİ|UPGRADE LEVEL|NIVEL DE MEJORA
+EK JUNKMAN PARÇASI|JUNKMAN UPGRADE|MEJORA JUNKMAN
+Burada seçtiğin araca takılı parçaları düzenlersin. Seviye sayısı büyüdükçe daha üst paket seçilir.|Edit the parts installed on this car. Higher numbers select better upgrades.|Edita las piezas instaladas. Los números más altos seleccionan mejores mejoras.
+Bu ayarları hazırla|Prepare these changes|Preparar estos cambios
+En üst paketler|Max upgrades|Mejoras al máximo
+Tüm Junkman'ı tak|Install all Junkman upgrades|Instalar todas las mejoras Junkman
+Fabrika ayarları|Factory setup|Configuración de fábrica
+Junkman'ı kaldır|Remove Junkman|Quitar Junkman
+Performans ayarları hazır. Alttan Yedekle ve kaydet'e bas.|Performance changes prepared. Select Back up and save to apply them.|Cambios de rendimiento preparados. Elige Copiar y guardar para aplicarlos.
+   ·   Arabalarım|   ·   My Cars|   ·   Mis coches
+   ·   Kariyer yuvası |   ·   Career slot |   ·   Plaza de carrera 
+Görsel parçalar…|Visual parts…|Piezas visuales…
+Görsel parçalar hazır…|Visual parts staged…|Piezas visuales preparadas…
+Pursuit Lab · Görsel parçalar|Pursuit Lab · Visual parts|Pursuit Lab · Piezas visuales
+Kaynak araç|Source car|Coche de origen
+Başka kayıt aç…|Open another save…|Abrir otra partida…
+Hazırladığın parçaları ana ekranda inceleyip yedek alarak kaydedebilirsin.|Review the staged parts on the main screen, then save with a backup.|Revisa las piezas preparadas en la pantalla principal y guarda con una copia de seguridad.
+Görsel parçaları hazırla|Stage visual parts|Preparar piezas visuales
+Hazırlığı geri al|Undo staged parts|Deshacer preparación
+Seçtiğin parçalar iki araçta da aynı.|Both cars already have the selected parts.|Los dos coches ya tienen las piezas seleccionadas.
+Bu kayıtta uygun araç yok. Aynı modelin bulunduğu başka bir kayıt aç.|No compatible car in this save. Open another save that contains the same model.|No hay un coche compatible en esta partida. Abre otra partida con el mismo modelo.
+Kaynak kayıt dosyasını aç|Open source save|Abrir partida de origen
+Kaynak dosya desteklenen kayıt boyutunda değil.|The source file is not a supported save size.|El tamaño del archivo de origen no es compatible.
+Açık kayıt|Current save|Partida abierta
+Görsel parçalar hazır. Alttan Yedekle ve kaydet'e bas.|Visual parts are staged. Click Save with backup below.|Piezas visuales preparadas. Pulsa Guardar con copia abajo.
+Görsel parça hazırlığı geri alındı.|Staged visual parts were removed.|Se deshizo la preparación de piezas visuales.
+Aynı model bir kaynak araç seç ve kopyalanacak parçaları işaretle.|Choose a source car of the same model, then select the parts to copy.|Elige un coche de origen del mismo modelo y marca las piezas que quieras copiar.
+Tavan|Roof|Techo
+Çıkartmalar|Decals|Pegatinas
+Cam filmi|Window tint|Tintado de lunas
+Göstergeler|Gauges|Indicadores
+Tamamlandı işaretini hazırla|Stage race as completed|Preparar carrera como completada
+Yarış hazırlığını geri al|Undo staged race|Deshacer carrera preparada
+Yarış tamamlandı|Race completed|Carrera completada
+Aşama hazırlamadan önce bekleyen yarış değişikliklerini kaydet veya geri al.|Save or undo staged race changes before staging a chapter.|Guarda o deshaz las carreras preparadas antes de preparar un capítulo.
+Kariyere taşı|Move to Career|Mover a Carrera
+Arabalarıma taşı|Move to My Cars|Mover a Mis coches
+Taşımayı geri al|Undo staged move|Deshacer traslado preparado
+Taşıma hazırlığı geri alındı.|Staged move removed.|Traslado preparado deshecho.
+Taşıma hazır. Alttan Yedekle ve kaydet'e bas.|Move is staged. Click Save with backup below.|Traslado preparado. Pulsa Guardar con copia abajo.
+Araç bu garaj taşımasına uygun değil.|This car is ineligible for the garage move.|Este coche no se puede trasladar.
+Taşıma için aktif kariyer aracı doğrulanamadı.|The active Career car could not be verified.|No se pudo verificar el coche activo de Carrera.
+Garaj yuvaları ile araç kayıtları eşleşmiyor.|Garage slots and car records do not match.|Las plazas de garaje y los registros de coches no coinciden.
+Taşıma için temiz ve boş kariyer yuvası bulunamadı.|No verified empty Career slot is available.|No hay una plaza de Carrera vacía y verificada.
+Aktif araç veya polis istatistiği olan araç taşınamaz.|The active car or a car with pursuit stats cannot be moved.|No se puede trasladar el coche activo ni uno con estadísticas de persecución.
+Bu kaynakla boya eşleşmiyor. Diğer parçaları seçebilirsin.|Paint data differs for this source. You can still select other parts.|La pintura de este origen difiere. Puedes seleccionar otras piezas.
+Bu iki kayıt arasında boya kopyalama doğrulanamadı.|Paint copying could not be verified between these saves.|No se pudo verificar la copia de pintura entre estas partidas.
+Kayıt değiştiği için boya yeniden hazırlanmalı.|The save changed. Stage the paint again.|La partida cambió. Vuelve a preparar la pintura.
+Kontrol|Tollbooth|Control
+Rakip|Rival|Rival
+Sadece kayıttaki rakibin normal yarışları düzenlenebilir.|Only normal races for the saved rival can be edited.|Solo se pueden editar las carreras normales del rival de la partida.
+Yarış kaydı tek bir etkinlikle eşleştirilemedi.|The race entry could not be matched to exactly one event.|No se pudo vincular el registro de la carrera a un único evento.
+
+Dosya diskte değişti|The save changed on disk|El archivo guardado cambió en disco
+Bekleyen düzenlemelerin hâlâ açık. Diskteki dosyaya yazılmadı.|Your edits are still pending. The file on disk was not overwritten.|Tus cambios siguen pendientes. El archivo no se sobrescribió.

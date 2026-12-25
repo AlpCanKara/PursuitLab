@@ -1,0 +1,66 @@
+{
+  "kind": "car_build_snapshot_v2",
+  "source_file": "generated: fresh-career pending band + GLOBALB.BUN presets",
+  "display_name": "Lotus Elise",
+  "source_kind": "Career",
+  "car_number": 119,
+  "signature_hex": "36 49 3D 31 36 49 3D 31",
+  "location_bits": 2,
+  "misc_bits": 15,
+  "parts_slot": 22,
+  "career_slot": 22,
+  "primary_owned_record_template": {
+    "car_number": 119,
+    "signature_hex": "36 49 3D 31 36 49 3D 31",
+    "location_bits": 2,
+    "misc_bits": 15,
+    "source_kind": "Career",
+    "parts_slot_placeholder": true,
+    "career_slot_placeholder": true
+  },
+  "primary_build_block": {
+    "abs_off": 36469,
+    "normalized_hex": "99 0C 9A 0C 9C 0C 9E 0C A0 0C A2 0C A4 0C A6 0C A8 0C AA 0C AC 0C AE 0C B0 0C B2 0C B4 0C B6 0C B8 0C BA 0C BC 0C BE 0C C0 0C C2 0C C4 0C CB 0C CC 0C CD 0C CE 0C CF 0C D0 0C D1 0C D2 0C D3 0C D4 0C D5 0C D6 0C D7 0C D8 0C D9 0C DA 0C DB 0C DC 0C DD 0C DE 0C DF 0C 87 26 E1 0C E7 0C EE 0C F5 0C FC 0C 03 0D 0A 0D 0C 0D 0D 0D 0E 0D 0F 0D 10 0D 11 0D 12 0D 13 0D 14 0D 15 0D 49 09 16 0D FF FF FF FF 4D 23 FF FF FF FF 0A 23 3A 0D 3B 0D 41 0D 48 0D 4F 0D 56 0D A4 0E 28 12 39 0F E3 0E E3 0E FF FF E1 0E 62 0C FF FF FF FF FF FF FF FF FF FF FF FF FF FF 2C 0C FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF 85 0C 97 0C FF FF FF FF FF FF FF FF FF FF FF FF 85 0C 97 0C D5 0B FF FF FF FF FF FF FF FF FF FF FF FF FF FF D5 0B FF FF FF FF FF FF FF FF FF FF FF FF FF FF 23 15 54 27 71 1E 71 1E 6F 1E FF FF FF FF FF FF CD CD 01 00 00 00 01 00 00 00 01 00 00 00 01 00 00 00 01 00 00 00 01 00 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 B8 42 D6 02 00 00 00 00",
+    "marker_hex": "16 CD CD CD",
+    "performance_levels": {
+      "Tires": 1,
+      "Brakes": 1,
+      "Suspension": 1,
+      "Transmission": 1,
+      "Engine": 1,
+      "Turbo": 1,
+      "NOS": 1
+    },
+    "primary_visual_fields": {
+      "Body Kit": "CB",
+      "Spoiler": "87 26",
+      "Roof": "49",
+      "Hood": "16",
+      "Rims": "4D 23",
+      "Paint": "A4",
+      "Body Vinyl": "28 12",
+      "Advanced Ptr": "39 0F",
+      "Windshield Decal": "62 0C",
+      "Rear Window Decal": "2C 0C",
+      "Left Door Decal": "FF FF",
+      "Number Visual A": "85 0C 97 0C",
+      "Right Door Decal": "FF FF",
+      "Number Visual B": "85 0C 97 0C",
+      "Left Quarter Decal": "D5 0B",
+      "Right Quarter Decal": "D5 0B",
+      "Window Tint": "23",
+      "Gauge A": "54",
+      "Gauge B": "71",
+      "Gauge C": "71",
+      "Gauge D": "6F"
+    }
+  },
+  "optional_visual_sidecar": null,
+  "provenance": {
+    "method": "pending-band harvest, VLT preset cross-check (EXACT on non-kit-derived slots)",
+    "donor_save": "fresh-career start save (clean profile)",
+    "pending_parts_slot": 22,
+    "preset": "CE_Elise",
+    "perf_rule": "pending package verbatim (career canon: min(presetride, model upgrade ladder))"
+  }
+}

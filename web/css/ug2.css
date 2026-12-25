@@ -1,0 +1,8 @@
+/* SMS inbox rows: the read/unread column keeps a fixed width on wide screens and
+   moves under the subject on phones, so long subjects are not cut off. */
+.ug2 .sms-state { width: 120px; flex: none; text-align: right; }
+@media (max-width: 560px) {
+  .ug2 .sms-row { flex-wrap: wrap; }
+  .ug2 .sms-row > .grow { flex: 1 1 calc(100% - 32px); }
+  .ug2 .sms-row > .sms-state { width: auto; flex: 0 0 100%; margin-left: 32px; font-size: 12px; }
+}

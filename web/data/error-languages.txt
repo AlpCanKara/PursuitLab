@@ -1,0 +1,120 @@
+Aktif kariyer aracı doğrulanamadı.|Could not verify the active career car.|No se pudo verificar el coche activo de carrera.
+Aracın parça kaydı doğrulanamadı.|Could not verify the car's parts record.|No se pudo verificar el registro de piezas del coche.
+Aranma puanı için tek bir araç seç.|Select one car for Bounty.|Elige un solo coche para Bounty.
+Araç #{0}|Car #{0}|Coche n.º {0}
+Araç eklemek için boş bir garaj yuvası seç.|Select an empty garage slot to add a car.|Elige una ranura vacía del garaje para añadir un coche.
+Araç kataloğu kaydı eksik.|The car catalog record is missing.|Falta el registro del catálogo de coches.
+Araç kataloğundaki veri doğrulanamadı.|Could not verify the car catalog data.|No se pudieron verificar los datos del catálogo de coches.
+Araç kaydı birden çok kez eşleşti.|The car record matched more than once.|El registro del coche coincide varias veces.
+Araç modeli veya sahiplik alanı doğrulanamadı.|Could not verify the car model or ownership field.|No se pudo verificar el modelo o el campo de propiedad del coche.
+Araç tablosu doğrulanamadı.|Could not verify the car table.|No se pudo verificar la tabla de coches.
+Araç yapısı doğrulanamadı.|Could not verify the car structure.|No se pudo verificar la estructura del coche.
+Araç şablonu biçimi tanınmadı.|Unrecognized car template format.|Formato de plantilla de coche desconocido.
+Araç şablonundaki veri doğrulanamadı.|Could not verify the car template data.|No se pudieron verificar los datos de la plantilla del coche.
+Arka amortisörler|Rear shocks|Amortiguadores traseros
+Arka denge çubuğu|Rear anti-roll bar|Barra estabilizadora trasera
+Arka lastik tutuşu|Rear tire grip|Agarre de neumáticos traseros
+Arka yükseklik|Rear ride height|Altura trasera
+Ayar dosyası açık garaj yuvasındaki araçla uyumlu değil.|The tuning file is incompatible with the car in the open garage slot.|El archivo de ajustes no es compatible con el coche de la ranura abierta del garaje.
+Ayar dosyası biçimi desteklenmiyor.|Unsupported tuning file format.|Formato de archivo de ajustes no compatible.
+Ayar dosyasındaki değerler doğrulanamadı.|Could not verify the values in the tuning file.|No se pudieron verificar los valores del archivo de ajustes.
+Ayar dosyasının bütünlük kontrolü başarısız.|The tuning file failed its integrity check.|Falló la comprobación de integridad del archivo de ajustes.
+Ayarları çıkarmak için açık ve dolu bir yuva seç.|Select an unlocked, occupied slot to extract the settings.|Elige una ranura desbloqueada y ocupada para extraer los ajustes.
+Açık ve dolu bir araç yuvası seç.|Select an unlocked, occupied car slot.|Elige una ranura de coche desbloqueada y ocupada.
+Ağırlık azaltma|Weight reduction|Reducción de peso
+Bu aracın stok Dyno verisi oyun kataloğunda bulunamadı.|This car's stock Dyno data was not found in the game catalog.|No se encontraron los datos Dyno de serie de este coche en el catálogo del juego.
+Bu araç dışa aktarma için ek görsel kayıt gerektiriyor.|This car requires an additional visual record for export.|Este coche necesita un registro visual adicional para exportarse.
+Bu araç veya özel parça alanı doğrulanamadı.|Could not verify this car or its custom parts field.|No se pudo verificar este coche o su campo de piezas especiales.
+Bu araçtaki Outrun değerleri ayar dosyasıyla uyumlu değil.|This car's Outrun values are incompatible with the tuning file.|Los valores Outrun de este coche no son compatibles con el archivo de ajustes.
+Bu kariyer sırası seçilen Heat seviyesini desteklemiyor.|This career rank does not support the selected Heat level.|Este puesto de carrera no admite el nivel de Heat seleccionado.
+Bu modelin stok motor verileri doğrulanamadı.|Could not verify this model's stock engine data.|No se pudieron verificar los datos del motor de serie de este modelo.
+Bu modelin stok tork eğrisi doğrulanamadı.|Could not verify this model's stock torque curve.|No se pudo verificar la curva de par de serie de este modelo.
+Bu performans parçası veya çakışan parça doğrulanamadı.|Could not verify this performance part or the conflicting part.|No se pudo verificar esta pieza de rendimiento o la pieza incompatible.
+Bu profil adı ZIP içinde zaten kullanılıyor.|This profile name is already used in the ZIP.|Este nombre de perfil ya se usa en el ZIP.
+Desteklenen Underground 2 kariyer kaydı bulunamadı.|No supported Underground 2 career save found.|No se encontró ninguna partida de carrera de Underground 2 compatible.
+Değişiklikler bekliyor|Unsaved changes|Cambios pendientes
+Değiştirmek için açık ve dolu bir yuva seç.|Select an unlocked, occupied slot to change.|Elige una ranura desbloqueada y ocupada para modificar.
+Direksiyon oranı|Steering ratio|Relación de dirección
+Dosya 64 MB sınırını aşıyor.|The file exceeds the 64 MB limit.|El archivo supera el límite de 64 MB.
+Doğrulanmış boş araç kaydı bulunamadı.|No verified empty car record found.|No se encontró ningún registro de coche vacío verificado.
+Doğrulanmış boş parça yuvası bulunamadı.|No verified empty part slot found.|No se encontró ninguna ranura de pieza vacía verificada.
+Dyno ayarları için açık bir araç yuvası seç.|Select an unlocked car slot for Dyno settings.|Elige una ranura de coche desbloqueada para los ajustes Dyno.
+Dyno ayarı 0–200 aralığında olmalı.|Dyno setting must be between 0 and 200.|El ajuste Dyno debe estar entre 0 y 200.
+Dyno eğrisi için kullanılabilir araç ve 0–200 arasında dokuz değer gerekli.|A usable car and nine values between 0 and 200 are required for the Dyno curve.|La curva Dyno requiere un coche disponible y nueve valores entre 0 y 200.
+Düzenlenen kaydın garaj dosyası açık profille eşleşmiyor.|The edited save's garage file does not match the open profile.|El archivo de garaje de la partida editada no coincide con el perfil abierto.
+Dışa aktarmak için açık paketin bir profilini seç.|Select a profile from the open package to export.|Elige un perfil del paquete abierto para exportar.
+ECU ve yakıt|ECU and fuel|ECU y combustible
+Ek görsel kayıt gerektiren araç şablonları bu sürümde desteklenmiyor.|Car templates requiring an additional visual record are not supported in this version.|Esta versión no admite plantillas de coches que requieran un registro visual adicional.
+Eşleşmeyen GARAGE.DAT bulundu. Bu profilde düzenleme kapalı.|A mismatched GARAGE.DAT was found. Editing is disabled for this profile.|Se encontró un GARAGE.DAT que no coincide. La edición está desactivada para este perfil.
+GARAGE.DAT bu kayıtla eşleşmiyor. Düzenlemek için eşleşen iki dosyayı aç.|GARAGE.DAT does not match this save. Open the two matching files to edit.|GARAGE.DAT no coincide con esta partida. Abre los dos archivos correspondientes para editar.
+GARAGE.DAT bu profilin geçerli garaj dosyasıyla eşleşmiyor.|GARAGE.DAT does not match this profile's current garage file.|GARAGE.DAT no coincide con el archivo de garaje actual de este perfil.
+Geçerli bir Blacklist aşaması seç.|Select a valid Blacklist stage.|Elige una etapa de Blacklist válida.
+Geçerli bir aktif kariyer aracı gerekiyor.|A valid active career car is required.|Se necesita un coche activo de carrera válido.
+Geçerli bir sürücü adı gir.|Enter a valid driver name.|Introduce un nombre de piloto válido.
+Görsel alan boyutu veya donanım değeri geçersiz.|Invalid visual field size or equipment value.|El tamaño del campo visual o el valor del equipamiento no es válido.
+Görsel parçalar için uyumlu araç doğrulanamadı.|Could not verify a compatible car for visual parts.|No se pudo verificar un coche compatible para las piezas visuales.
+Görünüm aktarımı için aynı modelde kullanılabilir bir araç seç.|Select an available car of the same model to transfer the appearance.|Elige un coche disponible del mismo modelo para transferir la apariencia.
+Görünüm dosyası biçimi desteklenmiyor.|Unsupported appearance file format.|Formato de archivo de apariencia no compatible.
+Görünüm dosyasındaki değerler doğrulanamadı.|Could not verify the values in the appearance file.|No se pudieron verificar los valores del archivo de apariencia.
+Görünüm dosyasının bütünlük kontrolü başarısız.|The appearance file failed its integrity check.|Falló la comprobación de integridad del archivo de apariencia.
+Görünümü düzenlemek için açık ve dolu bir yuva seç.|Select an unlocked, occupied slot to edit the appearance.|Elige una ranura desbloqueada y ocupada para editar la apariencia.
+Gövde parçaları|Body parts|Piezas de carrocería
+Gövde ve parça boyası|Body and parts paint|Pintura de carrocería y piezas
+Gövde, kaput ve karbon|Body, hood and carbon|Carrocería, capó y carbono
+Her araç için ayrı bir boş garaj yuvası gerekiyor.|Each car needs a separate empty garage slot.|Cada coche necesita una ranura vacía de garaje propia.
+Jantlar ve jant boyası|Rims and rim paint|Llantas y pintura de llantas
+Junkman hakkı 0 ile 9 arasında olmalı.|Junkman uses must be between 0 and 9.|Los usos de Junkman deben estar entre 0 y 9.
+Kapı ve özel donanım|Doors and special equipment|Puertas y equipamiento especial
+Kariyer değişikliği doğrulanamadı.|Could not verify the career change.|No se pudo verificar el cambio de carrera.
+Kariyer garajında doğrulanmış boş yuva yok.|There is no verified empty slot in the career garage.|No hay ninguna ranura vacía verificada en el garaje de carrera.
+Kaynak ayarda 0–200 dışında değer var.|The source settings contain a value outside 0–200.|Los ajustes de origen contienen un valor fuera de 0–200.
+Kaynak ayarı ve farklı hedef yarış türlerini seç.|Select the source setting and different target race types.|Elige el ajuste de origen y distintos tipos de carrera de destino.
+Kayıt açık|Save open|Partida abierta
+Kaçış ve yakalanma 0 ile 65.535 arasında olmalı.|Escapes and busts must be between 0 and 65,535.|Las huidas y arrestos deben estar entre 0 y 65.535.
+NOS akışı|NOS flow|Flujo de NOS
+NOS süresi|NOS duration|Duración de NOS
+NOS, fren ve yol tutuşu|NOS, brakes and grip|NOS, frenos y agarre
+Neon ve far ışığı|Neon and headlights|Neón y faros
+Oturuma dön|Return to session|Volver a la sesión
+Oyun kataloğunda Dyno araç tablosu bulunamadı.|The Dyno car table was not found in the game catalog.|No se encontró la tabla de coches Dyno en el catálogo del juego.
+Para değeri sıfır ile 2.147.483.647 arasında olmalı.|Money must be between 0 and 2,147,483,647.|El dinero debe estar entre 0 y 2.147.483.647.
+Parça seviyesi veya Junkman seçimi bu araca uygun değil.|The part level or Junkman selection is incompatible with this car.|El nivel de la pieza o la selección de Junkman no es compatible con este coche.
+Parçaları açmak için kullanılabilir araç seç.|Select an available car to unlock parts.|Elige un coche disponible para desbloquear piezas.
+Profil adı en fazla {0} karakter olabilir.|The profile name can have at most {0} characters.|El nombre del perfil puede tener como máximo {0} caracteres.
+Seçilen ödül veya hak adedi geçersiz.|The selected reward or number of uses is invalid.|La recompensa seleccionada o el número de usos no es válido.
+Seçili kaydın kariyer bölümü doğrulanamadı.|Could not verify the selected save's career section.|No se pudo verificar la sección de carrera de la partida seleccionada.
+Son dişli|Final drive|Relación final
+Stok Dyno tablosunda geçersiz değer var.|The stock Dyno table contains an invalid value.|La tabla Dyno de serie contiene un valor no válido.
+Sürücü adı en fazla 31 karakter olabilir.|The driver name can have at most 31 characters.|El nombre del piloto puede tener como máximo 31 caracteres.
+Sürücü adında oyunun desteklediği Latin-1 karakterleri kullan.|Use Latin-1 characters supported by the game in the driver name.|Usa caracteres Latin-1 admitidos por el juego en el nombre del piloto.
+Süspansiyon ve direksiyon|Suspension and steering|Suspensión y dirección
+Tanınmayan tarayıcı sıkıştırması.|Unrecognized browser compression.|Compresión del navegador desconocida.
+Tanınmayan tarayıcı veritabanı biçimi.|Unrecognized browser database format.|Formato de base de datos del navegador desconocido.
+Tarayıcı deposu açılamadı.|Could not open browser storage.|No se pudo abrir el almacenamiento del navegador.
+Tarayıcı veritabanı okunamadı.|Could not read the browser database.|No se pudo leer la base de datos del navegador.
+Tarayıcı veritabanında {0} dosyası eksik.|The file {0} is missing from the browser database.|Falta el archivo {0} en la base de datos del navegador.
+Taşımak için dolu bir kaynak ve boş, kilidi açık bir hedef seç.|Select an occupied source and an empty, unlocked destination to move.|Elige un origen ocupado y un destino vacío y desbloqueado para mover.
+Underground 2 kariyer kaydı veya yedek ZIP seç.|Select an Underground 2 career save or backup ZIP.|Elige una partida de carrera de Underground 2 o un ZIP de copia de seguridad.
+Vinil katmanları ve renkleri|Vinyl layers and colors|Capas y colores de vinilos
+Web profili adı 1–7 ASCII harf veya rakam olmalı.|The web profile name must contain 1–7 ASCII letters or digits.|El nombre del perfil web debe contener de 1 a 7 letras ASCII o números.
+Yalnızca boş yuvalar kilitlenebilir.|Only empty slots can be locked.|Solo se pueden bloquear las ranuras vacías.
+Yeni profil adı Windows’ta dosya adı olarak kullanılamıyor.|The new profile name cannot be used as a file name in Windows.|El nuevo nombre de perfil no se puede usar como nombre de archivo en Windows.
+Yer değiştirmek için iki farklı, açık ve dolu yuva seç.|Select two different unlocked, occupied slots to swap.|Elige dos ranuras distintas, desbloqueadas y ocupadas para intercambiar.
+ZIP arşivi okunamadı.|Could not read the ZIP archive.|No se pudo leer el archivo ZIP.
+ZIP girdisi beklenen boyutu aşıyor.|The ZIP entry exceeds its expected size.|La entrada ZIP supera el tamaño esperado.
+ZIP girdisi desteklenmeyen sıkıştırma kullanıyor.|The ZIP entry uses unsupported compression.|La entrada ZIP usa una compresión no compatible.
+ZIP girdisinin bütünlük kontrolü başarısız.|The ZIP entry failed its integrity check.|Falló la comprobación de integridad de la entrada ZIP.
+ZIP içinde Underground 2 kariyer profili bulunamadı.|No Underground 2 career profile found in the ZIP.|No se encontró ningún perfil de carrera de Underground 2 en el ZIP.
+ZIP sınırı aşıldı veya arşivde çakışan dosya adları var.|The ZIP limit was exceeded or the archive contains conflicting file names.|Se superó el límite del ZIP o hay nombres de archivo duplicados en el archivo.
+Ön amortisörler|Front shocks|Amortiguadores delanteros
+Ön denge çubuğu|Front anti-roll bar|Barra estabilizadora delantera
+Ön lastik tutuşu|Front tire grip|Agarre de neumáticos delanteros
+Ön yaylar|Front springs|Muelles delanteros
+Ön yere basma|Front downforce|Carga aerodinámica delantera
+Ön yükseklik|Front ride height|Altura delantera
+Özel donanım|Special equipment|Equipamiento especial
+Şablon seçtiğin rakip veya aşamayla eşleşmiyor.|The template does not match your selected rival or stage.|La plantilla no coincide con el rival o la etapa elegidos.
+Şablondaki kariyer alanları tanınmadı.|Unrecognized career fields in the template.|Campos de carrera desconocidos en la plantilla.
+Şablondaki performans düzeyi model sınırını aşıyor.|The template's performance level exceeds the model limit.|El nivel de rendimiento de la plantilla supera el límite del modelo.
+Şablonun kariyer bütünlüğü doğrulanamadı.|Could not verify the template's career integrity.|No se pudo verificar la integridad de carrera de la plantilla.
+Junkman envanterinde {0} boş yuva var. Daha az hak ekle.|There are {0} empty slots in the Junkman inventory. Add fewer uses.|Hay {0} ranuras vacías en el inventario de Junkman. Añade menos usos.

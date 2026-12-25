@@ -1,0 +1,428 @@
+10 yuvalı garaj|10-slot garage|Garaje de 10 ranuras
+100 = nötr ayar|100 = neutral setting|100 = ajuste neutro
+Ad değişikliği için Dışa aktar’ı kullan.|Use Export to change the name.|Usa Exportar para cambiar el nombre.
+Aktarılacak ayarları seç|Select settings to transfer|Selecciona los ajustes que quieres transferir
+Alt devir · İlk noktalara ağırlık|Low RPM · Emphasis on first points|Bajas revoluciones · Priorizar primeros puntos
+Altı aşamalı kariyer kataloğu gerekli.|A six-stage career catalog is required.|Se necesita un catálogo de carrera de seis etapas.
+Ana kariyer kaydı|Main career save|Partida principal de carrera
+Ana kariyer verisi bulunamadı.|Main career data not found.|No se encontraron los datos principales de carrera.
+Araç ayar dosyaları|Car setup files|Archivos de ajustes
+Araç ayarı indirildi.|Car setup downloaded.|Ajustes del coche descargados.
+Araç ayarı kaydedildi.|Car setup saved.|Ajustes del coche guardados.
+Araç kataloğu|Car catalog|Catálogo de coches
+Araç kataloğunu filtrele|Filter car catalog|Filtrar catálogo de coches
+Araçları hazırla|Prepare cars|Preparar coches
+Ayar dosyası aç…|Open setup file…|Abrir archivo de ajustes…
+Ayar dosyası kaydet…|Save setup file…|Guardar archivo de ajustes…
+Ayar dosyasında çakışan performans parçaları var.|The setup file contains conflicting performance parts.|El archivo contiene piezas de rendimiento incompatibles.
+Ayarları hazırla|Prepare settings|Preparar ajustes
+Ayarları karşılaştır|Compare settings|Comparar ajustes
+Aynı modelde başka araç yok. Başka bir kayıt açabilirsin.|There are no other cars of the same model. You can open another save.|No hay otros coches del mismo modelo. Puedes abrir otra partida.
+Aynı modelde kaynak araç yok|No source car of the same model|No hay ningún coche de origen del mismo modelo
+Aynı modeldeki kaynak aracı seç.|Select a source car of the same model.|Selecciona un coche de origen del mismo modelo.
+AÇIK|UNLOCKED|DESBLOQUEADO
+Açık profil|Open profile|Perfil abierto
+Ağırlık|Weight|Peso
+Aşama finali doğrulanamadı.|Stage finale could not be verified.|No se pudo verificar la final de etapa.
+Aşama sonuçları|Stage results|Resultados de la etapa
+Aşama sonuçlarını ve Bayview’deki kilit koşullarını incele.|Review stage results and unlock conditions in Bayview.|Consulta los resultados de etapa y las condiciones de desbloqueo en Bayview.
+Aşamanı seç; yarışları, fotoğraf hedeflerini ve dükkânları tamamla.|Choose your stage; complete races, photo targets and shops.|Elige tu etapa; completa carreras, objetivos de fotos y tiendas.
+Bayi araç listesi doğrulanamadı.|Dealer car list could not be verified.|No se pudo verificar la lista de coches del concesionario.
+Bayi araçları|Dealer cars|Coches del concesionario
+Bayi stok kaydı doğrulanamadı.|Dealer stock entry could not be verified.|No se pudo verificar el registro de existencias del concesionario.
+Bayi stok listesi etkinleştirildi.|Dealer stock list enabled.|Lista de existencias del concesionario activada.
+Bayii aracı oyun kataloğunda bulunamadı.|Dealer car not found in the game catalog.|No se encontró el coche del concesionario en el catálogo del juego.
+Bayview'de sıra sende.|Your turn in Bayview.|Te toca en Bayview.
+Başka araçtan aktar|Transfer from another car|Transferir desde otro coche
+Başlık|Title|Título
+Bilinmeyen aşama koşulu|Unknown stage condition|Condición de etapa desconocida
+Bir aşama finali doğrulanamadı.|A stage finale could not be verified.|No se pudo verificar una final de etapa.
+Bir kariyer kaydı veya tarayıcı yedeği aç.|Open a career save or browser backup.|Abre una partida de carrera o una copia del navegador.
+Bir kayıt veya kariyer kaydı ile GARAGE.DAT çiftini seç.|Select a save or a career save paired with GARAGE.DAT.|Selecciona una partida o una partida de carrera junto con GARAGE.DAT.
+Bir oyun seç veya kayıt dosyasını düzenleyicinin üzerine bırak.|Choose a game or drop a save file onto the editor.|Elige un juego o arrastra una partida al editor.
+Bir yuva seç; araç ekle, değiştir veya performansını düzenle.|Select a slot; add or replace a car, or edit its performance.|Selecciona una ranura; añade o cambia un coche, o edita su rendimiento.
+Bir yuva seçip katalogdan araç ekle veya değiştir.|Select a slot and add or replace a car from the catalog.|Selecciona una ranura y añade o cambia un coche del catálogo.
+Birden fazla araç seçmek için Ctrl tuşunu basılı tut.|Hold Ctrl to select multiple cars.|Mantén pulsada la tecla Ctrl para seleccionar varios coches.
+Boya ve cam filmi|Paint and window tint|Pintura y tintado de lunas
+Bu aramayla eşleşen araç yok.|No cars match this search.|Ningún coche coincide con la búsqueda.
+Bu araçta zaten tam performans takılı.|This car already has full performance upgrades.|Este coche ya tiene todas las mejoras de rendimiento.
+Bu ayar dosyası farklı bir araç modeline ait.|This setup file belongs to a different car model.|Este archivo de ajustes pertenece a otro modelo de coche.
+Bu boş yuvayı kilitle|Lock this empty slot|Bloquear esta ranura vacía
+Bu etkinlik etkin kariyer aşamasına henüz ulaşmadı.|This event has not yet reached the active career stage.|Este evento aún no ha llegado a la etapa activa de la carrera.
+Bu filtrelerle eşleşen etkinlik yok.|No events match these filters.|Ningún evento coincide con estos filtros.
+Bu filtrelerle eşleşen parça yok.|No parts match these filters.|Ninguna pieza coincide con estos filtros.
+Bu filtreyle eşleşen mesaj yok.|No messages match this filter.|Ningún mensaje coincide con este filtro.
+Bu işlem aracın takılı parçalarını değiştirir.|This changes the car's installed parts.|Esto cambia las piezas instaladas del coche.
+Bu kategorinin erişim işaretleri sıfırlansın mı?|Reset the access markers for this category?|¿Restablecer los marcadores de acceso de esta categoría?
+Bu mesajın metni seçili dil dosyasında bulunamadı.|This message was not found in the selected language file.|No se encontró este mensaje en el archivo de idioma seleccionado.
+Bu mesajın okundu durumu düzenlenemiyor.|The read status of this message cannot be changed.|No se puede cambiar el estado de lectura de este mensaje.
+Bu parça seçili araç ve kategoriyle uyumlu değil.|This part is not compatible with the selected car and category.|Esta pieza no es compatible con el coche y la categoría seleccionados.
+Bu parça takıldığında çakışan takılı parçalar çıkarılır.|Installing this part removes conflicting installed parts.|Al instalar esta pieza se quitarán las piezas incompatibles.
+Bu rapor için oyun kataloğunu seç.|Select the game catalog for this report.|Selecciona el catálogo del juego para este informe.
+Bu yedek kalıcı olarak silinsin mi? Geri alınamaz.|Permanently delete this backup? This cannot be undone.|¿Eliminar esta copia de seguridad permanentemente? No se puede deshacer.
+Bu yuvanın kilidini aç|Unlock this slot|Desbloquear esta ranura
+Checksum hatası var. Kaydetmeden önce onar.|There is a Checksum error. Repair it before saving.|Hay un error de Checksum. Repáralo antes de guardar.
+Checksum onarımı|Checksum repair|Reparación de Checksum
+Checksum onarımı kayda hazırlandı.|Checksum repair prepared for saving.|Reparación de Checksum preparada para guardar.
+Checksum’ları onar|Repair Checksums|Reparar Checksums
+Değişiklik yok.|No changes.|Sin cambios.
+Değişiklikler yeni bir dosya olarak dışa aktarılacak.|Changes will be exported as a new file.|Los cambios se exportarán como un archivo nuevo.
+Dil dosyası gerekli|Language file required|Se necesita un archivo de idioma
+Dil dosyası seç…|Select language file…|Seleccionar archivo de idioma…
+Diskteki kayıt → Seçili yedek. Kaydedilmiş değerler karşılaştırılır.|Save on disk → Selected backup. Saved values are compared.|Partida en disco → Copia seleccionada. Se comparan los valores guardados.
+Diğer kayıt alanlarında fark var.|Other save fields differ.|Hay diferencias en otros campos de la partida.
+Dolu ve açık bir araç yuvası seç.|Select an occupied, unlocked car slot.|Selecciona una ranura de coche ocupada y desbloqueada.
+Dolu ve açık bir yuva seç.|Select an occupied, unlocked slot.|Selecciona una ranura ocupada y desbloqueada.
+Dosya adı yeni sürücü adıyla aynı olmalı.|The file name must match the new driver name.|El nombre del archivo debe coincidir con el nuevo nombre del piloto.
+Dyno aracı|Dyno car|Coche para Dyno
+Dyno ayarları|Dyno settings|Ajustes de Dyno
+Dyno ayarları hazırlandı.|Dyno settings prepared.|Ajustes de Dyno preparados.
+Dyno ayarlarına git|Go to Dyno settings|Ir a los ajustes de Dyno
+Dyno simülasyonu|Dyno simulation|Simulación de Dyno
+Dyno simülasyonu için oyun kataloğunu seç.|Select the game catalog for Dyno simulation.|Selecciona el catálogo del juego para la simulación de Dyno.
+Dyno önerisi doğrulanamadı.|Dyno recommendation could not be verified.|No se pudo verificar la recomendación de Dyno.
+Dyno önerisi hazırlandı.|Dyno recommendation prepared.|Recomendación de Dyno preparada.
+Dönen jant kapağı|Spinning rim|Llanta giratoria
+Dükkân işaretleri|Shop markers|Marcadores de tiendas
+Dükkân koşulları doğrulanamadı.|Shop conditions could not be verified.|No se pudieron verificar las condiciones de las tiendas.
+Dükkânlar|Shops|Tiendas
+Düzenlenecek araç|Car to edit|Coche que editar
+Dış başlık|Outer header|Cabecera exterior
+ECU ve turbo eğrileri|ECU and turbo curves|Curvas de ECU y turbo
+ECU ve turbo eğrisine aynı değerleri uygular.|Applies the same values to ECU and turbo curves.|Aplica los mismos valores a las curvas de ECU y turbo.
+ECU, turbo ve sürüş ayarlarını yarış türüne göre düzenle.|Adjust ECU, turbo and driving settings for the race type.|Ajusta ECU, turbo y conducción según el tipo de carrera.
+En az bir araç seç.|Select at least one car.|Selecciona al menos un coche.
+En az bir bölüm seç.|Select at least one section.|Selecciona al menos una sección.
+En az bir görünüm grubu seç.|Select at least one appearance group.|Selecciona al menos un grupo de apariencia.
+Erişim izni ver|Grant access|Conceder acceso
+Etkinlik türü|Event type|Tipo de evento
+Etkinliği tamamla|Complete event|Completar evento
+Eğri değerleri doğrulanamadı.|Curve values could not be verified.|No se pudieron verificar los valores de la curva.
+Eğri önayarları|Curve presets|Preajustes de curva
+Eşleşen parça yok.|No matching parts.|No hay piezas coincidentes.
+Far ampulü|Headlight bulb|Bombilla del faro
+Fotoğraf hedefi doğrulanamadı.|Photo target could not be verified.|No se pudo verificar el objetivo de fotos.
+GLOBALB.BUN parça kataloğu okunamadı.|Could not read the GLOBALB.BUN parts catalog.|No se pudo leer el catálogo de piezas de GLOBALB.BUN.
+Garaj yuvaları|Garage slots|Ranuras del garaje
+Garaj yuvası|Garage slot|Ranura del garaje
+Garaj, araç tasarımı, Dyno ve kariyer.|Garage, car styling, Dyno and career.|Garaje, diseño de coches, Dyno y carrera.
+Garajdaki aracı değiştir|Replace car in garage|Cambiar coche del garaje
+Gelişmiş Dyno ayarları|Advanced Dyno settings|Ajustes avanzados de Dyno
+Geniş gövde kiti|Wide body kit|Kit de carrocería ancho
+Geçerli bir Pursuit Lab oyun verisi paketi seç.|Select a valid Pursuit Lab game data package.|Selecciona un paquete válido de datos del juego de Pursuit Lab.
+Geçersiz kayıt|Invalid save|Partida no válida
+Görsel parça kataloğu|Visual parts catalog|Catálogo de piezas visuales
+Görünüm aktarımı hazırlandı.|Appearance transfer prepared.|Transferencia de apariencia preparada.
+Görünüm dosyaları|Appearance files|Archivos de apariencia
+Görünüm dosyası aç…|Open appearance file…|Abrir archivo de apariencia…
+Görünüm gruplarını seç|Select appearance groups|Selecciona los grupos de apariencia
+Görünümü de ekle|Include appearance|Incluir apariencia
+Görünümü düzenle|Edit appearance|Editar apariencia
+Görünümü kaydet…|Save appearance…|Guardar apariencia…
+Gösterge seti|Gauge set|Juego de indicadores
+Gövde boyası|Body paint|Pintura de carrocería
+Gövde neonu|Body neon|Neón de carrocería
+Gövde ve jant|Body and wheels|Carrocería y llantas
+Haritada keşfedilmeyi bekliyor|Waiting to be discovered on the map|Pendiente de descubrir en el mapa
+Haritadaki dükkân ve bayi işaretlerini kayda hazırla.|Prepare shop and dealer markers on the map for saving.|Prepara los marcadores de tiendas y concesionarios del mapa para guardar.
+Hazırlığı sıfırla|Reset preparation|Restablecer preparación
+Hedef garaj yuvası|Target garage slot|Ranura de destino del garaje
+Hedef kariyer aşaması|Target career stage|Etapa de carrera de destino
+Hedef yuva seç|Select target slot|Seleccionar ranura de destino
+Henüz değişiklik yok.|No changes yet.|Aún no hay cambios.
+Hesaplanıyor…|Calculating…|Calculando…
+Jant boyası|Wheel paint|Pintura de llantas
+Kapı stili|Door style|Estilo de puertas
+Kariyer %100 tamamlandı olarak hazırlandı.|Career prepared as 100% complete.|Carrera preparada como completada al 100%.
+Kariyer aşaması hazırlandı.|Career stage prepared.|Etapa de carrera preparada.
+Kariyer etkinliği doğrulanamadı.|Career event could not be verified.|No se pudo verificar el evento de carrera.
+Kariyer kaydı|Career save|Partida de carrera
+Kariyer kaydını aç|Open career save|Abrir partida de carrera
+Kariyer koşulları|Career conditions|Condiciones de carrera
+Kariyer parça koşulu doğrulanamadı.|Career part condition could not be verified.|No se pudo verificar la condición de pieza de carrera.
+Kariyer parça sırası doğrulanamadı.|Career part order could not be verified.|No se pudo verificar el orden de piezas de carrera.
+Kariyer sonrası|After career|Carrera completada
+Kariyer ve garajı birlikte ZIP olarak dışa aktar.|Export career and garage together as a ZIP.|Exporta la carrera y el garaje juntos como ZIP.
+Kariyeri aç|Open career|Abrir carrera
+Katalog adı bulunamadı.|Catalog name not found.|No se encontró el nombre del catálogo.
+Katalog adı eksik.|Catalog name missing.|Falta el nombre del catálogo.
+Katalogdaki araçlar|Cars in catalog|Coches del catálogo
+Kaydedildiğinde dosyaya yazılacaklar:|Changes to be written to the file when saved:|Cambios que se escribirán en el archivo al guardar:
+Kaydetmeden önce saklanan kayıtlar. Yalnızca bu tarayıcıda durur.|Saves stored before saving. They remain only in this browser.|Partidas guardadas antes de cada guardado. Solo permanecen en este navegador.
+Kaydı bırak|Drop save|Suelta la partida
+Kaydı veya oyun verisi paketini bırak|Drop a save or game data package|Suelta una partida o un paquete de datos del juego
+Kaynak araç bu araçla aynı görünüyor.|The source car looks the same as this car.|El coche de origen parece igual a este coche.
+Kaynak kaydın sağlama toplamı geçersiz.|The source save checksum is invalid.|La suma de comprobación de la partida de origen no es válida.
+Kayıt + GARAGE.DAT|Save + GARAGE.DAT|Partida + GARAGE.DAT
+Kayıt açılamadı. Dosya taşınmış veya erişim kaldırılmış olabilir.|Could not open the save. The file may have moved or access may have been removed.|No se pudo abrir la partida. Puede que se haya movido el archivo o retirado el acceso.
+Kayıt başka bir program tarafından değiştirildi. Üzerine yazılmadı.|The save was changed by another program. It was not overwritten.|Otro programa modificó la partida. No se sobrescribió.
+Kayıt bütünlüğü. Ayrıntı için tıkla.|Save integrity. Click for details.|Integridad de la partida. Haz clic para ver los detalles.
+Kayıt dosyasıyla aynı klasördeki GARAGE.DAT'ı da birlikte seç.|Also select GARAGE.DAT from the same folder as the save file.|Selecciona también GARAGE.DAT de la misma carpeta que la partida.
+Kayıtta eksik veya yinelenen etkinlik var.|The save has missing or duplicate events.|La partida tiene eventos ausentes o duplicados.
+Kayıtta yeni etkinlik için boş yer yok.|There is no room for a new event in the save.|No hay espacio para un nuevo evento en la partida.
+Kayıttaki kariyer etkinlikleri doğrulanamadı.|Career events in the save could not be verified.|No se pudieron verificar los eventos de carrera de la partida.
+Kilit koşulları|Unlock conditions|Condiciones de desbloqueo
+Koşullar karşılandı|Conditions met|Condiciones cumplidas
+Koşulları henüz karşılanmamış dükkânlar da haritada görünecek. Devam edilsin mi?|Shops whose conditions are not yet met will also appear on the map. Continue?|También aparecerán en el mapa las tiendas cuyas condiciones aún no se cumplen. ¿Continuar?
+Koşulları karşılayan dükkânlar haritada açılacak.|Shops whose conditions are met will be unlocked on the map.|Las tiendas cuyas condiciones se cumplen se desbloquearán en el mapa.
+Mesaj adları için oyun kataloğu gerekli|Game catalog required for message names|Se necesita el catálogo del juego para los nombres de mensajes
+Mesaj dili seçilmedi|No message language selected|No se ha seleccionado el idioma de los mensajes
+Mesaj filtresi|Message filter|Filtro de mensajes
+Mesaj metinleri için oyunun LANGUAGES\English.bin dosyasını seç.|Select the game's LANGUAGES\English.bin file for message text.|Selecciona el archivo LANGUAGES\English.bin del juego para los textos de los mensajes.
+Model veya sürücü ara|Search model or driver|Buscar modelo o piloto
+Motor boyası|Engine paint|Pintura del motor
+Nötr 100|Neutral 100|Neutro 100
+Nötr · Tüm noktalar 100|Neutral · All points 100|Neutro · Todos los puntos a 100
+OYUN KÜTÜPHANESİ|GAME LIBRARY|BIBLIOTECA DE JUEGOS
+Okundu işaretle|Mark as read|Marcar como leído
+Okunmadı işaretle|Mark as unread|Marcar como no leído
+Okunmamış SMS|Unread SMS|SMS sin leer
+Onarım hazır|Repair ready|Reparación lista
+Onarım kayda hazırlanıyor|Preparing repair for saving|Preparando la reparación para guardar
+Onarımı hazırla|Prepare repair|Preparar reparación
+Orta devir · Orta noktalara ağırlık|Mid RPM · Emphasis on middle points|Revoluciones medias · Priorizar puntos centrales
+Oturum geri yüklenemedi|Session could not be restored|No se pudo restaurar la sesión
+Outrun parçaları|Outrun parts|Piezas de Outrun
+Oyun bu kaydı bozuk sayabilir. Kaydederken kontroller yeniden hesaplanır.|The game may consider this save corrupt. Checks are recalculated when saving.|El juego puede considerar dañada esta partida. Las comprobaciones se recalculan al guardar.
+Oyun dosyaları hazır|Game files ready|Archivos del juego listos
+Oyun dosyalarını seç…|Select game files…|Seleccionar archivos del juego…
+Oyun dosyası bu tarayıcıda saklanamadı; sayfa yenilenince yeniden seçmen gerekecek.|The game file could not be stored in this browser; select it again after refreshing.|No se pudo guardar el archivo del juego en este navegador; tendrás que seleccionarlo de nuevo al actualizar.
+Oyun dosyasındaki araç listesi eksik.|The car list in the game file is incomplete.|La lista de coches del archivo del juego está incompleta.
+Oyun kataloğu|Game catalog|Catálogo del juego
+Oyun kataloğu aç…|Open game catalog…|Abrir catálogo del juego…
+Oyun kataloğu eksik.|Game catalog missing.|Falta el catálogo del juego.
+Oyun kataloğu katman sınırını aşıyor.|Game catalog exceeds the layer limit.|El catálogo del juego supera el límite de capas.
+Oyun klasörünü seç…|Select game folder…|Seleccionar carpeta del juego…
+Oyun verileri içe aktarıldı.|Game data imported.|Datos del juego importados.
+Oyun verileri…|Game data…|Datos del juego…
+Tam performans|Full performance|Rendimiento completo
+Toplu ekle|Add in bulk|Añadir en lote
+Etkinlik ara|Search events|Buscar eventos
+Oyun verisi paketi çok büyük.|Game data package is too large.|El paquete de datos del juego es demasiado grande.
+Oyun verisi paketinin bütünlük kontrolü başarısız. Yeni bir kopya kullan.|The game data package failed its integrity check. Use a new copy.|Falló la comprobación de integridad del paquete de datos del juego. Usa una copia nueva.
+Oyundaki SMS kutusunu gör ve mesajları okundu olarak işaretle.|View the in-game SMS inbox and mark messages as read.|Consulta la bandeja de SMS del juego y marca los mensajes como leídos.
+Oyunun kaydı|Game save|Partida del juego
+Oyunun üç kontrolü de doğru.|All three game checks are valid.|Las tres comprobaciones del juego son correctas.
+Paketi dışa aktar…|Export package…|Exportar paquete…
+Paketi içe aktar…|Import package…|Importar paquete…
+Parça adı ara|Search part name|Buscar nombre de pieza
+Parça ara|Search parts|Buscar piezas
+Parça durumu|Part status|Estado de la pieza
+Parça durumu bu kayıtta doğrulanamadı.|Part status could not be verified in this save.|No se pudo verificar el estado de la pieza en esta partida.
+Parça kataloğu için oyunun GLOBALB.BUN dosyası gerekli.|The game's GLOBALB.BUN file is required for the parts catalog.|Se necesita el archivo GLOBALB.BUN del juego para el catálogo de piezas.
+Parça kataloğunu aç|Open parts catalog|Abrir catálogo de piezas
+Parça kategorisi|Part category|Categoría de pieza
+Parça kilitleri|Part unlocks|Desbloqueos de piezas
+Parça yuvası|Part slot|Ranura de pieza
+Parça önizlemesi|Part preview|Vista previa de la pieza
+Parçaları tek tek seç veya aynı modeldeki başka bir araçtan aktar.|Select parts individually or transfer them from another car of the same model.|Selecciona las piezas una a una o transfiérelas desde otro coche del mismo modelo.
+Parçayı hazırla|Prepare part|Preparar pieza
+Parçayı tak|Install part|Instalar pieza
+Parçayı çıkar|Remove part|Quitar pieza
+Performans parçaları|Performance parts|Piezas de rendimiento
+Profilini, paranı ve kariyer durumunu tek bakışta gör.|See your profile, money and career status at a glance.|Consulta de un vistazo tu perfil, dinero y estado de la carrera.
+Pursuit Lab araç ayarı|Pursuit Lab car setup|Ajustes de coche de Pursuit Lab
+Renk önizlemesi|Color preview|Vista previa del color
+SATIN ALINMIŞ|PURCHASED|COMPRADO
+SMS kayıtları ve sayaçları doğrulanamadı.|SMS entries and counters could not be verified.|No se pudieron verificar los registros y contadores de SMS.
+SMS kutusu boş.|The SMS inbox is empty.|La bandeja de SMS está vacía.
+SMS mesajları|SMS messages|Mensajes SMS
+SMS mesajlarının metinleri için. İsteğe bağlı.|For SMS message text. Optional.|Para los textos de los mensajes SMS. Opcional.
+SMS tanımı doğrulanamadı.|SMS definition could not be verified.|No se pudo verificar la definición del SMS.
+Seçilen araç sayısı boş yuva sayısını aşıyor.|The number of selected cars exceeds the number of empty slots.|El número de coches seleccionados supera el de ranuras vacías.
+Seçilen görünümü hazırla|Prepare selected appearance|Preparar apariencia seleccionada
+Seçilen klasörde GLOBAL\GLOBALB.BUN bulunamadı. Oyunun kurulu olduğu klasörü seç.|GLOBAL\GLOBALB.BUN was not found in the selected folder. Select the game's installation folder.|No se encontró GLOBAL\GLOBALB.BUN en la carpeta seleccionada. Selecciona la carpeta de instalación del juego.
+Seçili aracı yuvaya ekle|Add selected car to slot|Añadir coche seleccionado a la ranura
+Seçili aracın parça erişim işaretlerini düzenle.|Edit part access markers for the selected car.|Edita los marcadores de acceso a piezas del coche seleccionado.
+Seçili yuva|Selected slot|Ranura seleccionada
+Son açılanlar listesi temizlendi.|Recent list cleared.|Lista de recientes borrada.
+Son değişikliği geri al (Ctrl+Z)  ·  Yinele: Ctrl+Y|Undo last change (Ctrl+Z)  ·  Redo: Ctrl+Y|Deshacer el último cambio (Ctrl+Z)  ·  Rehacer: Ctrl+Y
+Spoiler boyası|Spoiler paint|Pintura del alerón
+Stok güç eğrisi ve Dyno simülasyonu için oyunun GLOBALB.BUN dosyası gerekli.|The game's GLOBALB.BUN file is required for the stock power curve and Dyno simulation.|Se necesita el archivo GLOBALB.BUN del juego para la curva de potencia de serie y la simulación de Dyno.
+Stok listesinde devre dışı|Disabled in stock list|Desactivado en la lista de existencias
+Stok önizleme…|Stock preview…|Vista previa de serie…
+Stop lambaları|Taillights|Luces traseras
+Sürücü profili|Driver profile|Perfil del piloto
+Sürüş ayarları|Driving settings|Ajustes de conducción
+Takası hazırla|Prepare swap|Preparar intercambio
+Takılı parçalar bu yuvayı kapatıyor.|Installed parts block this slot.|Las piezas instaladas bloquean esta ranura.
+Tarayıcı dosyaya yazma izni vermedi.|The browser did not grant permission to write to the file.|El navegador no concedió permiso para escribir en el archivo.
+Tarayıcı dosyaya yazma izni vermedi. Değişiklikler kaybolmadı; tekrar dene veya Dışa aktar'ı kullan.|The browser did not grant permission to write to the file. Your changes are safe; try again or use Export.|El navegador no concedió permiso para escribir en el archivo. Los cambios no se han perdido; inténtalo de nuevo o usa Exportar.
+Tarayıcı sürümü|Browser version|Versión del navegador
+Taşımayı hazırla|Prepare move|Preparar traslado
+Tek bir kayıt veya ZIP seç; garaj için kayıt ile GARAGE.DAT'ı birlikte seç.|Select one save or ZIP; for the garage, select the save and GARAGE.DAT together.|Selecciona una partida o un ZIP; para el garaje, selecciona la partida y GARAGE.DAT juntos.
+Toplu araç ekle|Add cars in bulk|Añadir coches en lote
+Tüm aşamalar|All stages|Todas las etapas
+Tüm dükkânlar|All shops|Todas las tiendas
+Tüm gizli dükkânların işaretleri hazırlandı.|All hidden shop markers prepared.|Marcadores de todas las tiendas ocultas preparados.
+Tüm kariyer yarışları ve fotoğraf hedefleri tamamlandı olarak hazırlanacak. Devam edilsin mi?|All career races and photo targets will be prepared as complete. Continue?|Todas las carreras y objetivos de fotos del modo carrera se prepararán como completados. ¿Continuar?
+Tüm mesajlar|All messages|Todos los mensajes
+Tüm mesajlar okundu olarak hazırlandı.|All messages prepared as read.|Todos los mensajes preparados como leídos.
+Tüm parçalar|All parts|Todas las piezas
+Tüm türler|All types|Todos los tipos
+Tüm yuvaların kilidini aç|Unlock all slots|Desbloquear todas las ranuras
+Tümünü nötrle|Set all to neutral|Poner todo en neutro
+Tümünü okundu işaretle|Mark all as read|Marcar todo como leído
+Underground 2 GLOBALB.BUN parça tabloları okunamadı.|Could not read Underground 2 GLOBALB.BUN parts tables.|No se pudieron leer las tablas de piezas GLOBALB.BUN de Underground 2.
+Underground 2 dil tablosu okunamadı.|Could not read the Underground 2 language table.|No se pudo leer la tabla de idioma de Underground 2.
+Underground 2 kariyer kaydı, tarayıcı yedeği (ZIP) ya da kayıt + GARAGE.DAT aç.|Open an Underground 2 career save, browser backup (ZIP), or save + GARAGE.DAT.|Abre una partida de carrera de Underground 2, una copia del navegador (ZIP) o una partida + GARAGE.DAT.
+Underground 2'nin kurulu olduğu klasörü bir kez seç. Dosyalar bu tarayıcıda saklanır, hiçbir yere gönderilmez.|Select the Underground 2 installation folder once. Files stay in this browser and are not sent anywhere.|Selecciona una vez la carpeta de instalación de Underground 2. Los archivos permanecen en este navegador y no se envían a ningún sitio.
+Uygun kaynak kayıt bulunamadı.|No suitable source save found.|No se encontró una partida de origen adecuada.
+Vinil ve çıkartma|Vinyl and decals|Vinilos y pegatinas
+Vites oranlarını da optimize et|Also optimize gear ratios|Optimizar también las relaciones de cambio
+Yalnızca farklar|Differences only|Solo diferencias
+Yarış ayarları|Race settings|Ajustes de carrera
+Yarış ayarı|Race setup|Ajuste de carrera
+Yarış türüne göre ayar aranıyor…|Finding setup for race type…|Buscando ajustes para el tipo de carrera…
+Yarışlar ve dükkânlar oyunun kendi ilerleme koşullarına bağlıdır.|Races and shops depend on the game's own progression conditions.|Las carreras y tiendas dependen de las condiciones de progreso del juego.
+Yarışlar ve fotoğraf hedefleri|Races and photo targets|Carreras y objetivos de fotos
+Yarışların aşaması|Race stage|Etapa de las carreras
+Yedek geri yüklendi  ·  Önceki dosya Yedekler'de|Backup restored  ·  Previous file in Backups|Copia restaurada  ·  Archivo anterior en Copias de seguridad
+Yedek indirildi. Oyundaki dosyanın yerine koy.|Backup downloaded. Replace the game file with it.|Copia descargada. Sustituye el archivo del juego por ella.
+Yedek türü açık dosyayla eşleşmiyor.|Backup type does not match the open file.|El tipo de copia no coincide con el archivo abierto.
+Yedeğe dön|Restore backup|Restaurar copia
+Yedeği karşılaştır|Compare backup|Comparar copia
+Yedeği sil|Delete backup|Eliminar copia
+Yeni adla dışa aktar|Export with new name|Exportar con nombre nuevo
+Yerel kayıtlar|Local saves|Partidas locales
+Yuva işlemi hazırlandı.|Slot action prepared.|Acción de ranura preparada.
+Yuva işlemleri|Slot actions|Acciones de ranura
+Yuvadaki aracı değiştir…|Replace car in slot…|Cambiar coche de la ranura…
+ZIP olarak dışa aktar|Export as ZIP|Exportar como ZIP
+nfsu2-web'den indirilen yedek ZIP'i doğrudan aç.|Open a backup ZIP downloaded from nfsu2-web directly.|Abre directamente un ZIP de copia descargado de nfsu2-web.
+Ön tampon|Front bumper|Parachoques delantero
+Önce açtığın dosyanın bir yedeği bu tarayıcıda saklanır, sonra dosya güncellenir.|A backup of the opened file is stored in this browser before the file is updated.|Se guarda una copia del archivo abierto en este navegador antes de actualizarlo.
+Önce kaydın bütünlüğünü kontrol et.|Check the save integrity first.|Comprueba primero la integridad de la partida.
+Önce oyun kataloğunu ve dil dosyasını seç.|Select the game catalog and language file first.|Selecciona primero el catálogo del juego y el archivo de idioma.
+Öneriyi hazırla|Prepare recommendation|Preparar recomendación
+Özel dükkân koşulu|Special shop condition|Condición de tienda especial
+Özel performans parçaları|Unique performance parts|Piezas de rendimiento especiales
+Üst devir · Son noktalara ağırlık|High RPM · Emphasis on final points|Altas revoluciones · Priorizar últimos puntos
+Üç kontrol de başarılı|All three checks passed|Las tres comprobaciones son correctas
+İsimsiz profil|Unnamed profile|Perfil sin nombre
+İşaretleri sıfırla|Reset markers|Restablecer marcadores
+İşaretli bölümler kaynak araçtan kopyalanacak.|Checked sections will be copied from the source car.|Las secciones marcadas se copiarán del coche de origen.
+İşlem yapmak için bir parça seç.|Select a part to continue.|Selecciona una pieza para continuar.
+✓ Tamamlandı|✓ Completed|✓ Completado
+{0} tarihli yedek geri yüklensin mi?|Restore backup dated {0}?|¿Restaurar la copia del {0}?
+{0} yuva {1} için hazırlandı.|{0} prepared for slot {1}.|{0} preparado para la ranura {1}.
+{0} araç hazırlandı.|{0} cars prepared.|{0} coches preparados.
+{0} uygulandı.|{0} applied.|{0} aplicado.
+{0} ayar değişti|{0} settings changed|{0} ajustes modificados
+Kariyer kaydı · {0}|Career save · {0}|Partida de carrera · {0}
+Mesajlar|Messages|Mensajes
+BAYVIEW · {0}|BAYVIEW · {0}|BAYVIEW · {0}
+Aşama|Stage|Etapa
+Sürücü adı|Driver name|Nombre del piloto
+Kayıt özeti|Save summary|Resumen de la partida
+{0} / {1} yuva dolu|{0} / {1} slots occupied|{0} / {1} ranuras ocupadas
+Kayıt bütünlüğü|Save integrity|Integridad de la partida
+Kayıt bütünlüğü doğrulandı · {0} garaj yuvası|Save integrity verified · {0} garage slots|Integridad de la partida verificada · {0} ranuras del garaje
+Ana kariyer kaydı · {0} · {1}|Main career save · {0} · {1}|Partida principal de carrera · {0} · {1}
+Her parça grubunun en üst seviyesini ve dokuz özel performans parçasını takar. Kaydetmeden geri alınabilir.|Installs the highest level of each part group and nine unique performance parts. Can be undone before saving.|Instala el nivel más alto de cada grupo de piezas y nueve piezas de rendimiento especiales. Se puede deshacer antes de guardar.
+Etkin aşama · {0}|Active stage · {0}|Etapa activa · {0}
+Giriş|Introduction|Introducción
+Aşama {0}|Stage {0}|Etapa {0}
+{0} / {1} etkinlik · {2} / {3} fotoğraf · {4} uygun dükkân|{0} / {1} events · {2} / {3} photos · {4} eligible shops|{0} / {1} eventos · {2} / {3} fotos · {4} tiendas disponibles
+Fotoğraf|Photo|Foto
+{0} sonuç|{0} results|{0} resultados
+Tur yarışı {0}|Circuit race {0}|Carrera de circuito {0}
+Tur yarışı · {0}|Circuit race · {0}|Carrera de circuito · {0}
+Giriş etkinliği {0}|Introduction event {0}|Evento de introducción {0}
+Giriş · {0}|Introduction · {0}|Introducción · {0}
+Aşama {0} · {1}|Stage {0} · {1}|Etapa {0} · {1}
+Kariyer sonrası · {0}|After career · {0}|Carrera completada · {0}
+Fotoğraf {0}|Photo {0}|Foto {0}
+Kariyer etkinlikleri|Career events|Eventos de carrera
+Oyun dosyaları|Game files|Archivos del juego
+{0} etkinlik, {1} dükkân, {2} görsel parça|{0} events, {1} shops, {2} visual parts|{0} eventos, {1} tiendas, {2} piezas visuales
+{0} etkinlik, {1} dükkân|{0} events, {1} shops|{0} eventos, {1} tiendas
+Dil dosyası|Language file|Archivo de idioma
+GLOBALB.BUN seç…|Select GLOBALB.BUN…|Seleccionar GLOBALB.BUN…
+Koşulları karşılayan dükkânlar ({0})|Eligible shops ({0})|Tiendas disponibles ({0})
+Tüm gizli dükkânların işaretleri…|All hidden shop markers…|Marcadores de todas las tiendas ocultas…
+{0} kayıt|{0} entries|{0} registros
+{0} yarış · {1} URL · {2} sponsor|{0} races · {1} URL · {2} sponsors|{0} carreras · {1} URL · {2} patrocinadores
+Seçili yuva · {0} · {1}|Selected slot · {0} · {1}|Ranura seleccionada · {0} · {1}
+Boş yuvaya taşı veya dolu yuvayla takas et. Araç ayarları korunur.|Move to an empty slot or swap with an occupied slot. Car settings are preserved.|Traslada a una ranura vacía o intercambia con una ocupada. Se conservan los ajustes del coche.
+{0} · Yuva {1}|{0} · Slot {1}|{0} · Ranura {1}
+{0} takılı · {1} satın alınmış · {2} $ kayıtlı parça harcaması|{0} installed · {1} purchased · {2} $ recorded spending on parts|{0} instaladas · {1} compradas · {2} $ de gasto registrado en piezas
+Takılı|Installed|Instalado
+Satın alınmamış|Not purchased|No comprado
+Tüm kategoriler|All categories|Todas las categorías
+Tam performans hazırlandı · {0} parça|Full performance prepared · {0} parts|Rendimiento completo preparado · {0} piezas
+Kilitleri aç|Unlock|Desbloquear
+{0} · Yuva {1} · .plu2build dosyası aynı modeldeki başka bir araca uygulanabilir.|{0} · Slot {1} · The .plu2build file can be applied to another car of the same model.|{0} · Ranura {1} · El archivo .plu2build se puede aplicar a otro coche del mismo modelo.
+Dışa aktar|Export|Exportar
+İçe aktar|Import|Importar
+Parçaları tek tek seç veya aynı modele ait bir görünüm dosyası kullan.|Select parts individually or use an appearance file for the same model.|Selecciona las piezas una a una o usa un archivo de apariencia del mismo modelo.
+ECU ve turbo değerleri değişiklik listesine anında eklenir.|ECU and turbo values are added to the change list immediately.|Los valores de ECU y turbo se añaden inmediatamente a la lista de cambios.
+Gelişmiş ayarlar…|Advanced settings…|Ajustes avanzados…
+ECU ve turbo eğrisi|ECU and turbo curve|Curva de ECU y turbo
+{0} yerine {1} hazırlanacak. Bu yuvadaki performans ve Dyno ayarları sıfırlanacak. Devam edilsin mi?|{1} will be prepared in place of {0}. Performance and Dyno settings in this slot will be reset. Continue?|Se preparará {1} en lugar de {0}. Se restablecerán los ajustes de rendimiento y Dyno de esta ranura. ¿Continuar?
+{0} katalog kaydı · GLOBALB.BUN|{0} catalog entries · GLOBALB.BUN|{0} registros del catálogo · GLOBALB.BUN
+Seçili|Selected|Seleccionado
+Takılı · {0}|Installed · {0}|Instalado · {0}
+{0} · .plu2style dosyası aynı modeldeki araca uygulanır.|{0} · The .plu2style file applies to a car of the same model.|{0} · El archivo .plu2style se aplica a un coche del mismo modelo.
+{0} eğrisi hazırlandı.|{0} curve prepared.|Curva {0} preparada.
+Nötr|Neutral|Neutra
+Alt devir|Low RPM|Bajas revoluciones
+Orta devir|Mid RPM|Revoluciones medias
+Üst devir|High RPM|Altas revoluciones
+{0} · Kaynak: {1}|{0} · Source: {1}|{0} · Origen: {1}
+{0} farklı ayar|{0} different settings|{0} ajustes diferentes
+Geçerli|Current|Actual
+{0} ayarını kopyala|Copy {0} setup|Copiar ajuste de {0}
+Kopyalamayı hazırla|Prepare copy|Preparar copia
+Karşılaştırma|Comparison|Comparación
+Güç {0} kW · Tork {1} Nm|Power {0} kW · Torque {1} Nm|Potencia {0} kW · Par {1} Nm
+0–60 mph {0} sn · ¼ mil {1} sn · Son hız {2}|0–60 mph {0} s · ¼ mile {1} s · Top speed {2}|0–60 mph {0} s · ¼ de milla {1} s · Velocidad máxima {2}
+Güç (kW)|Power (kW)|Potencia (kW)
+Vites hızları (km/sa) · {0}|Gear speeds (km/h) · {0}|Velocidades por marcha (km/h) · {0}
+{0} · Oyunun kendi motor verileri (parçasız)|{0} · Game engine data (without parts)|{0} · Datos del motor del juego (sin piezas)
+Güç ve tork eğrisi|Power and torque curve|Curva de potencia y par
+{0} · {1} · Ayar ölçeği 0–200. 100, aracın nötr ayarıdır.|{0} · {1} · Setting range 0–200. 100 is the car's neutral setting.|{0} · {1} · Escala de ajuste 0–200. 100 es el ajuste neutro del coche.
+{0} azalt|Decrease {0}|Reducir {0}
+{0} mesaj · {1} okunmamış|{0} messages · {1} unread|{0} mensajes · {1} sin leer
+Okunmamış|Unread|Sin leer
+Okunmuş|Read|Leído
+Mesajı aç…|Open message…|Abrir mensaje…
+Dil dosyası…|Language file…|Archivo de idioma…
+Geçmişi temizle|Clear history|Borrar historial
+{0} · Değişiklikler bekliyor|{0} · Changes pending|{0} · Cambios pendientes
+{0} · Kayıt açık|{0} · Save open|{0} · Partida abierta
+Blacklist, polis takibi, garaj ve performans.|Blacklist, police pursuits, garage and performance.|Blacklist, persecuciones policiales, garaje y rendimiento.
+Most Wanted’ı aç|Open Most Wanted|Abrir Most Wanted
+Underground 2’yi aç|Open Underground 2|Abrir Underground 2
+Kayıtların bilgisayarından çıkmaz; okuma ve yazma bu tarayıcıda yapılır. Pursuit Lab, Electronic Arts ile bağlantılı değildir. Need for Speed, Electronic Arts Inc.'in ticari markasıdır.|Your saves stay on your computer; reading and writing happen in this browser. Pursuit Lab is not affiliated with Electronic Arts. Need for Speed is a trademark of Electronic Arts Inc.|Tus partidas permanecen en tu ordenador; la lectura y escritura se realizan en este navegador. Pursuit Lab no está afiliado a Electronic Arts. Need for Speed es una marca comercial de Electronic Arts Inc.
+Henüz açılmış kayıt yok.|No saves opened yet.|Aún no se ha abierto ninguna partida.
+Arka yaylar|Rear springs|Muelles traseros
+1. vites|1st gear|1.ª marcha
+2. vites|2nd gear|2.ª marcha
+3. vites|3rd gear|3.ª marcha
+4. vites|4th gear|4.ª marcha
+5. vites|5th gear|5.ª marcha
+6. vites|6th gear|6.ª marcha
+Fren dengesi|Brake balance|Equilibrio de frenada
+Arka yere basma|Rear downforce|Carga aerodinámica trasera
+Sprint {0}|Sprint {0}|Sprint {0}
+Sprint · {0}|Sprint · {0}|Sprint · {0}
+Drag {0}|Drag {0}|Drag {0}
+Drag · {0}|Drag · {0}|Drag · {0}
+Drift {0}|Drift {0}|Drift {0}
+Drift · {0}|Drift · {0}|Drift · {0}
+Street X {0}|Street X {0}|Street X {0}
+Street X · {0}|Street X · {0}|Street X · {0}
+URL {0}|URL {0}|URL {0}
+URL · {0}|URL · {0}|URL · {0}
+Sponsor {0}|Sponsor {0}|Sponsor {0}
+Sponsor · {0}|Sponsor · {0}|Sponsor · {0}
+GARAGE.DAT · {0} · {1}|GARAGE.DAT · {0} · {1}|GARAGE.DAT · {0} · {1}
+Profil ZIP'i · {0}|Profile ZIP · {0}|ZIP del perfil · {0}
+Kayıt + GARAGE.DAT · {0}|Save + GARAGE.DAT · {0}|Partida + GARAGE.DAT · {0}
+Tam performans hazırlandı · {0} parça · {1} parça doğrulanamadığı için atlandı|Full performance prepared · {0} parts · {1} parts skipped because they could not be verified|Rendimiento completo preparado · {0} piezas · {1} piezas omitidas por no poder verificarse
+Yarışlar|Races|Carreras
+Oyun kütüphanesi|Game library|Biblioteca de juegos
+Satın alınmış|Purchased|Comprado
+Kariyeri %100 tamamla|Complete career 100%|Completar carrera al 100%
+Yuva işlemleri…|Slot actions…|Acciones de ranura…
